@@ -1,0 +1,210 @@
+{
+  "modelSource": "obj",
+  "shape": "lamp",
+  "objFile": "lamp_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "Lamp!  I love lamp.",
+    "aestheticRating": null
+  },
+  "totalClicks": 17,
+  "totalHits": 8,
+  "faceHits": {
+    "lamp_f1288": 1,
+    "lamp_f1531": 1,
+    "lamp_f1257": 1,
+    "lamp_f1303": 1,
+    "lamp_f2346": 1,
+    "lamp_f4588": 1,
+    "lamp_f2323": 1,
+    "lamp_f6470": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 67,
+      "y": 60,
+      "timestamp": 1796440167039,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 290,
+      "y": 137,
+      "timestamp": 1796440167320,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1288,
+        "point3d": {
+          "x": -0.3819,
+          "y": 0.1962,
+          "z": 0.23
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 153,
+      "y": 44,
+      "timestamp": 1796440167601,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 213,
+      "y": 253,
+      "timestamp": 1796440167986,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 333,
+      "y": 103,
+      "timestamp": 1796440168258,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 229,
+      "y": 60,
+      "timestamp": 1796440168545,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1531,
+        "point3d": {
+          "x": -0.2743,
+          "y": 0.584,
+          "z": -0.0515
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 260,
+      "y": 142,
+      "timestamp": 1796440168850,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1257,
+        "point3d": {
+          "x": -0.4593,
+          "y": 0.1695,
+          "z": 0.0868
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 218,
+      "y": 104,
+      "timestamp": 1796440169249,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1303,
+        "point3d": {
+          "x": -0.3352,
+          "y": 0.3573,
+          "z": -0.1018
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 187,
+      "y": 154,
+      "timestamp": 1796440169601,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 2346,
+        "point3d": {
+          "x": 0.3199,
+          "y": 0.1677,
+          "z": -0.3413
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 238,
+      "y": 185,
+      "timestamp": 1796440169928,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 4588,
+        "point3d": {
+          "x": -0.1623,
+          "y": -0.0284,
+          "z": -0.0119
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 303,
+      "y": 76,
+      "timestamp": 1796440170913,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 144,
+      "y": 82,
+      "timestamp": 1796440171241,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 303,
+      "y": 280,
+      "timestamp": 1796440171576,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 46,
+      "y": 278,
+      "timestamp": 1796440171895,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 291,
+      "y": 158,
+      "timestamp": 1796440172176,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 2323,
+        "point3d": {
+          "x": 0.3316,
+          "y": 0.1434,
+          "z": -0.3579
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 279,
+      "y": 243,
+      "timestamp": 1796440174600,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 236,
+      "y": 315,
+      "timestamp": 1796440175010,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 6470,
+        "point3d": {
+          "x": -0.141,
+          "y": -0.7043,
+          "z": -0.0192
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-05T03:09:45.873Z"
+}
