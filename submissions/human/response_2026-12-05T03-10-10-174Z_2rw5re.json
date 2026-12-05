@@ -1,0 +1,120 @@
+{
+  "modelSource": "builtin",
+  "shape": "human",
+  "objFile": "human_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "Dude with tall feet",
+    "aestheticRating": null
+  },
+  "totalClicks": 8,
+  "totalHits": 5,
+  "faceHits": {
+    "head_f544": 1,
+    "torso_f549": 1,
+    "torso_f999": 1,
+    "l_thigh_f12": 1,
+    "l_shin_f12": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 209,
+      "y": 98,
+      "timestamp": 1796440190614,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 245,
+      "y": 49,
+      "timestamp": 1796440191550,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 544,
+        "point3d": {
+          "x": -0.1871,
+          "y": 0.973,
+          "z": 0.0341
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 305,
+      "y": 102,
+      "timestamp": 1796440192046,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 251,
+      "y": 128,
+      "timestamp": 1796440192422,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 549,
+        "point3d": {
+          "x": -0.2722,
+          "y": 0.3777,
+          "z": 0.0828
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 190,
+      "y": 172,
+      "timestamp": 1796440192934,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 253,
+      "y": 190,
+      "timestamp": 1796440193759,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 999,
+        "point3d": {
+          "x": -0.2067,
+          "y": -0.0712,
+          "z": 0.0949
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 236,
+      "y": 243,
+      "timestamp": 1796440194545,
+      "hit3d": {
+        "meshName": "l_thigh",
+        "faceIndex": 12,
+        "point3d": {
+          "x": -0.2133,
+          "y": -0.4669,
+          "z": -0.0271
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 235,
+      "y": 309,
+      "timestamp": 1796440195214,
+      "hit3d": {
+        "meshName": "l_shin",
+        "faceIndex": 12,
+        "point3d": {
+          "x": -0.1907,
+          "y": -0.9616,
+          "z": -0.0375
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-05T03:10:09.950Z"
+}
