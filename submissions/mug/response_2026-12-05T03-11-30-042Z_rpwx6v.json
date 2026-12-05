@@ -1,0 +1,125 @@
+{
+  "modelSource": "builtin",
+  "shape": "mug",
+  "objFile": "mug_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "Milkshake",
+    "aestheticRating": null
+  },
+  "totalClicks": 10,
+  "totalHits": 4,
+  "faceHits": {
+    "cup_body_f60": 1,
+    "cup_body_f81": 1,
+    "cup_body_f66": 1,
+    "cup_body_f79": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 262,
+      "y": 78,
+      "timestamp": 1796440279727,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 157,
+      "y": 95,
+      "timestamp": 1796440279965,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 225,
+      "y": 93,
+      "timestamp": 1796440280430,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 229,
+      "y": 41,
+      "timestamp": 1796440280871,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 137,
+      "y": 183,
+      "timestamp": 1796440281390,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 344,
+      "y": 147,
+      "timestamp": 1796440281790,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 170,
+      "y": 267,
+      "timestamp": 1796440282286,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 60,
+        "point3d": {
+          "x": -0.33,
+          "y": -0.2363,
+          "z": -0.19
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 297,
+      "y": 331,
+      "timestamp": 1796440282631,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 81,
+        "point3d": {
+          "x": -0.3458,
+          "y": -0.4064,
+          "z": 0.1527
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 198,
+      "y": 191,
+      "timestamp": 1796440283711,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 66,
+        "point3d": {
+          "x": -0.4022,
+          "y": -0.028,
+          "z": -0.1071
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 289,
+      "y": 283,
+      "timestamp": 1796440284054,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 79,
+        "point3d": {
+          "x": -0.3735,
+          "y": -0.2697,
+          "z": 0.1271
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-05T03:11:29.782Z"
+}
