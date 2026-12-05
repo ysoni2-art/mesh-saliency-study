@@ -1,0 +1,596 @@
+{
+  "modelSource": "builtin",
+  "shape": "chair",
+  "objFile": "chair_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 4
+  },
+  "totalClicks": 54,
+  "totalHits": 23,
+  "faceHits": {
+    "backrest_f3": 1,
+    "seat_f3": 1,
+    "seat_f2": 1,
+    "leg_bl_f16": 1,
+    "leg_fl_f15": 1,
+    "leg_fr_f17": 1,
+    "backrest_f8": 5,
+    "backrest_f2": 1,
+    "backrest_f9": 4,
+    "arm_sup_l_f16": 1,
+    "arm_sup_r_f3": 1,
+    "cushion_f8": 1,
+    "arm_sup_l_f1": 1,
+    "seat_f0": 2,
+    "backrest_f1": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 196,
+      "y": 115,
+      "timestamp": 1796430752359,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 312,
+      "y": 152,
+      "timestamp": 1796430752809,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 268,
+      "y": 121,
+      "timestamp": 1796430753546,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 245,
+      "y": 169,
+      "timestamp": 1796430754290,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 161,
+      "y": 155,
+      "timestamp": 1796430755037,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 3,
+        "point3d": {
+          "x": -0.35,
+          "y": 0.0973,
+          "z": -0.3078
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 265,
+      "y": 196,
+      "timestamp": 1796430755803,
+      "hit3d": {
+        "meshName": "seat",
+        "faceIndex": 3,
+        "point3d": {
+          "x": -0.35,
+          "y": -0.0608,
+          "z": 0.0995
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 192,
+      "y": 196,
+      "timestamp": 1796430759458,
+      "hit3d": {
+        "meshName": "seat",
+        "faceIndex": 2,
+        "point3d": {
+          "x": -0.35,
+          "y": -0.0608,
+          "z": -0.1862
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 275,
+      "y": 216,
+      "timestamp": 1796430760319,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 189,
+      "y": 225,
+      "timestamp": 1796430762385,
+      "hit3d": {
+        "meshName": "leg_bl",
+        "faceIndex": 16,
+        "point3d": {
+          "x": 0.2423,
+          "y": -0.2454,
+          "z": -0.2761
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 247,
+      "y": 248,
+      "timestamp": 1796430763153,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 281,
+      "y": 254,
+      "timestamp": 1796430763945,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 281,
+      "y": 209,
+      "timestamp": 1796430764699,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 326,
+      "y": 214,
+      "timestamp": 1796430765430,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 152,
+      "y": 267,
+      "timestamp": 1796430766310,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 211,
+      "y": 284,
+      "timestamp": 1796430767081,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 286,
+      "y": 295,
+      "timestamp": 1796430767823,
+      "hit3d": {
+        "meshName": "leg_fl",
+        "faceIndex": 15,
+        "point3d": {
+          "x": 0.2487,
+          "y": -0.6279,
+          "z": 0.2492
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 247,
+      "y": 313,
+      "timestamp": 1796430768675,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 219,
+      "y": 324,
+      "timestamp": 1796430769327,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 155,
+      "y": 307,
+      "timestamp": 1796430770005,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 304,
+      "y": 321,
+      "timestamp": 1796430770868,
+      "hit3d": {
+        "meshName": "leg_fr",
+        "faceIndex": 17,
+        "point3d": {
+          "x": -0.3159,
+          "y": -0.5657,
+          "z": 0.2572
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 270,
+      "y": 329,
+      "timestamp": 1796430771579,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 138,
+      "y": 349,
+      "timestamp": 1796430772187,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 182,
+      "y": 71,
+      "timestamp": 1796430774183,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 8,
+        "point3d": {
+          "x": -0.0941,
+          "y": 0.4975,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 165,
+      "y": 9,
+      "timestamp": 1796430775099,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 2,
+        "point3d": {
+          "x": -0.35,
+          "y": 0.6688,
+          "z": -0.2957
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 231,
+      "y": 151,
+      "timestamp": 1796430779951,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 9,
+        "point3d": {
+          "x": -0.0505,
+          "y": 0.1626,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 325,
+      "y": 146,
+      "timestamp": 1796430780733,
+      "hit3d": {
+        "meshName": "arm_sup_l",
+        "faceIndex": 16,
+        "point3d": {
+          "x": 0.3589,
+          "y": 0.1433,
+          "z": 0.242
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 279,
+      "y": 130,
+      "timestamp": 1796430781612,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 9,
+        "point3d": {
+          "x": 0.2149,
+          "y": 0.2739,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 226,
+      "y": 102,
+      "timestamp": 1796430782420,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 8,
+        "point3d": {
+          "x": -0.0762,
+          "y": 0.428,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 226,
+      "y": 81,
+      "timestamp": 1796430783007,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 8,
+        "point3d": {
+          "x": -0.0762,
+          "y": 0.5479,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 273,
+      "y": 68,
+      "timestamp": 1796430783460,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 8,
+        "point3d": {
+          "x": 0.1806,
+          "y": 0.6164,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 294,
+      "y": 168,
+      "timestamp": 1796430784482,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 9,
+        "point3d": {
+          "x": 0.3005,
+          "y": 0.0685,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 172,
+      "y": 124,
+      "timestamp": 1796430785247,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 150,
+      "y": 104,
+      "timestamp": 1796430785860,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 156,
+      "y": 180,
+      "timestamp": 1796430786518,
+      "hit3d": {
+        "meshName": "arm_sup_r",
+        "faceIndex": 3,
+        "point3d": {
+          "x": -0.3529,
+          "y": 0,
+          "z": 0.2337
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 262,
+      "y": 178,
+      "timestamp": 1796430787439,
+      "hit3d": {
+        "meshName": "cushion",
+        "faceIndex": 8,
+        "point3d": {
+          "x": 0.0884,
+          "y": 0.0063,
+          "z": 0.3025
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 273,
+      "y": 245,
+      "timestamp": 1796430788192,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 198,
+      "y": 222,
+      "timestamp": 1796430789963,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 232,
+      "y": 236,
+      "timestamp": 1796430790848,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 308,
+      "y": 99,
+      "timestamp": 1796430791614,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 198,
+      "y": 61,
+      "timestamp": 1796430792198,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 8,
+        "point3d": {
+          "x": -0.2303,
+          "y": 0.6592,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 198,
+      "y": 251,
+      "timestamp": 1796430793208,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 232,
+      "y": 276,
+      "timestamp": 1796430793966,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 258,
+      "y": 158,
+      "timestamp": 1796430805377,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 229,
+      "y": 116,
+      "timestamp": 1796430806047,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 175,
+      "y": 168,
+      "timestamp": 1796430807238,
+      "hit3d": {
+        "meshName": "arm_sup_l",
+        "faceIndex": 1,
+        "point3d": {
+          "x": 0.3878,
+          "y": 0.0474,
+          "z": 0.25
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 165,
+      "y": 202,
+      "timestamp": 1796430807702,
+      "hit3d": {
+        "meshName": "seat",
+        "faceIndex": 0,
+        "point3d": {
+          "x": 0.35,
+          "y": -0.0851,
+          "z": 0.2929
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 232,
+      "y": 196,
+      "timestamp": 1796430808297,
+      "hit3d": {
+        "meshName": "seat",
+        "faceIndex": 0,
+        "point3d": {
+          "x": 0.35,
+          "y": -0.0608,
+          "z": 0.0314
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 269,
+      "y": 208,
+      "timestamp": 1796430808737,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 314,
+      "y": 146,
+      "timestamp": 1796430809364,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 1,
+        "point3d": {
+          "x": 0.35,
+          "y": 0.1337,
+          "z": -0.2908
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 251,
+      "y": 59,
+      "timestamp": 1796430810243,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 291,
+      "y": 161,
+      "timestamp": 1796430811080,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 9,
+        "point3d": {
+          "x": -0.1647,
+          "y": 0.0978,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 249,
+      "y": 251,
+      "timestamp": 1796430811702,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 350,
+      "y": 146,
+      "timestamp": 1796430812289,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 280,
+      "y": 76,
+      "timestamp": 1796430813178,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-05T00:33:33.931Z"
+}
