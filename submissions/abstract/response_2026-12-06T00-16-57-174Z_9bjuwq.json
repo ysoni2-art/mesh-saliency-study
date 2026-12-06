@@ -1,0 +1,710 @@
+{
+  "modelSource": "obj",
+  "shape": "abstract",
+  "objFile": "abstract_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "A featureless item with a shape vaguely similar to that of a lampshade. It could be round, but it's difficult to tell.",
+    "aestheticRating": null
+  },
+  "totalClicks": 46,
+  "totalHits": 41,
+  "faceHits": {
+    "abstract_f24984": 1,
+    "abstract_f18210": 1,
+    "abstract_f15161": 1,
+    "abstract_f24059": 1,
+    "abstract_f12154": 1,
+    "abstract_f24356": 1,
+    "abstract_f8933": 1,
+    "abstract_f8889": 1,
+    "abstract_f10011": 1,
+    "abstract_f10354": 1,
+    "abstract_f41393": 1,
+    "abstract_f40291": 1,
+    "abstract_f13970": 1,
+    "abstract_f27112": 1,
+    "abstract_f41403": 1,
+    "abstract_f58226": 1,
+    "abstract_f69184": 1,
+    "abstract_f70566": 1,
+    "abstract_f69385": 1,
+    "abstract_f68577": 1,
+    "abstract_f42190": 1,
+    "abstract_f28791": 1,
+    "abstract_f64215": 1,
+    "abstract_f57009": 1,
+    "abstract_f40847": 1,
+    "abstract_f94863": 1,
+    "abstract_f89276": 1,
+    "abstract_f90493": 1,
+    "abstract_f75888": 1,
+    "abstract_f83588": 1,
+    "abstract_f90221": 1,
+    "abstract_f89203": 1,
+    "abstract_f85007": 1,
+    "abstract_f72356": 1,
+    "abstract_f89569": 1,
+    "abstract_f86022": 1,
+    "abstract_f82830": 1,
+    "abstract_f71771": 1,
+    "abstract_f75436": 1,
+    "abstract_f74807": 1,
+    "abstract_f78288": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 221,
+      "y": 180,
+      "timestamp": 1796516121355,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 24984,
+        "point3d": {
+          "x": -0.5685,
+          "y": 0,
+          "z": -0.0774
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 302,
+      "y": 250,
+      "timestamp": 1796516122130,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 18210,
+        "point3d": {
+          "x": -0.6027,
+          "y": -0.2827,
+          "z": 0.2513
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 180,
+      "y": 273,
+      "timestamp": 1796516122892,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 15161,
+        "point3d": {
+          "x": -0.6262,
+          "y": -0.3713,
+          "z": -0.2384
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 124,
+      "y": 153,
+      "timestamp": 1796516123487,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 24059,
+        "point3d": {
+          "x": -0.5741,
+          "y": 0.1129,
+          "z": -0.478
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 207,
+      "y": 66,
+      "timestamp": 1796516123972,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 12154,
+        "point3d": {
+          "x": -0.6502,
+          "y": 0.4461,
+          "z": -0.1272
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 342,
+      "y": 151,
+      "timestamp": 1796516124521,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 24356,
+        "point3d": {
+          "x": -0.5747,
+          "y": 0.1185,
+          "z": 0.4195
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 338,
+      "y": 43,
+      "timestamp": 1796516125146,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 8933,
+        "point3d": {
+          "x": -0.6797,
+          "y": 0.5269,
+          "z": 0.3759
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 93,
+      "y": 44,
+      "timestamp": 1796516126037,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 8889,
+        "point3d": {
+          "x": -0.6779,
+          "y": 0.5223,
+          "z": -0.5627
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 52,
+      "y": 169,
+      "timestamp": 1796516126681,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 85,
+      "y": 302,
+      "timestamp": 1796516127168,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 10011,
+        "point3d": {
+          "x": -0.6604,
+          "y": -0.4751,
+          "z": -0.6014
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 419,
+      "y": 312,
+      "timestamp": 1796516127799,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 10354,
+        "point3d": {
+          "x": -0.6726,
+          "y": -0.5083,
+          "z": 0.6901
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 422,
+      "y": 172,
+      "timestamp": 1796516128242,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 185,
+      "y": 287,
+      "timestamp": 1796516130726,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 41393,
+        "point3d": {
+          "x": -0.2235,
+          "y": -0.4359,
+          "z": 0.5901
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 177,
+      "y": 188,
+      "timestamp": 1796516131136,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 40291,
+        "point3d": {
+          "x": -0.256,
+          "y": -0.0334,
+          "z": 0.5967
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 52,
+      "y": 191,
+      "timestamp": 1796516131512,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 67,
+      "y": 38,
+      "timestamp": 1796516131995,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 13970,
+        "point3d": {
+          "x": -0.6424,
+          "y": 0.5251,
+          "z": 0.7277
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 100,
+      "y": 120,
+      "timestamp": 1796516132705,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 27112,
+        "point3d": {
+          "x": -0.5361,
+          "y": 0.2313,
+          "z": 0.6833
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 184,
+      "y": 33,
+      "timestamp": 1796516133167,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 41403,
+        "point3d": {
+          "x": -0.229,
+          "y": 0.5975,
+          "z": 0.5911
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 305,
+      "y": 58,
+      "timestamp": 1796516133641,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 58226,
+        "point3d": {
+          "x": 0.2614,
+          "y": 0.4949,
+          "z": 0.5978
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 375,
+      "y": 36,
+      "timestamp": 1796516134524,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 69184,
+        "point3d": {
+          "x": 0.5176,
+          "y": 0.5546,
+          "z": 0.6762
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 382,
+      "y": 159,
+      "timestamp": 1796516134889,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 70566,
+        "point3d": {
+          "x": 0.5407,
+          "y": 0.0787,
+          "z": 0.6852
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 377,
+      "y": 88,
+      "timestamp": 1796516135423,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 69385,
+        "point3d": {
+          "x": 0.5269,
+          "y": 0.353,
+          "z": 0.6797
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 373,
+      "y": 308,
+      "timestamp": 1796516135796,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 68577,
+        "point3d": {
+          "x": 0.513,
+          "y": -0.4918,
+          "z": 0.6744
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 195,
+      "y": 331,
+      "timestamp": 1796516136290,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 42190,
+        "point3d": {
+          "x": -0.1852,
+          "y": -0.6173,
+          "z": 0.5834
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 65,
+      "y": 297,
+      "timestamp": 1796516136683,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 112,
+      "y": 231,
+      "timestamp": 1796516137096,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 28791,
+        "point3d": {
+          "x": -0.4941,
+          "y": -0.1966,
+          "z": 0.6673
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 340,
+      "y": 231,
+      "timestamp": 1796516137543,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 64215,
+        "point3d": {
+          "x": 0.3966,
+          "y": -0.201,
+          "z": 0.6339
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 306,
+      "y": 184,
+      "timestamp": 1796516138025,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 57009,
+        "point3d": {
+          "x": 0.2667,
+          "y": -0.0167,
+          "z": 0.599
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 228,
+      "y": 258,
+      "timestamp": 1796516138362,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 40847,
+        "point3d": {
+          "x": -0.0509,
+          "y": -0.3227,
+          "z": 0.5697
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 113,
+      "y": 323,
+      "timestamp": 1796516139674,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 94863,
+        "point3d": {
+          "x": 0.687,
+          "y": -0.5453,
+          "z": 0.4841
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 115,
+      "y": 38,
+      "timestamp": 1796516140178,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 89276,
+        "point3d": {
+          "x": 0.6852,
+          "y": 0.5407,
+          "z": 0.4795
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 94,
+      "y": 162,
+      "timestamp": 1796516141213,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 90493,
+        "point3d": {
+          "x": 0.5709,
+          "y": 0.0735,
+          "z": 0.6015
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 91,
+      "y": 234,
+      "timestamp": 1796516142113,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 75888,
+        "point3d": {
+          "x": 0.5891,
+          "y": -0.2181,
+          "z": 0.6058
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 97,
+      "y": 87,
+      "timestamp": 1796516142442,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 83588,
+        "point3d": {
+          "x": 0.6262,
+          "y": 0.3713,
+          "z": 0.5696
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 171,
+      "y": 32,
+      "timestamp": 1796516143363,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 90221,
+        "point3d": {
+          "x": 0.6943,
+          "y": 0.5635,
+          "z": 0.2626
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 275,
+      "y": 43,
+      "timestamp": 1796516143842,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 89203,
+        "point3d": {
+          "x": 0.6797,
+          "y": 0.5269,
+          "z": -0.1352
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 352,
+      "y": 67,
+      "timestamp": 1796516144346,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 85007,
+        "point3d": {
+          "x": 0.6485,
+          "y": 0.4412,
+          "z": -0.4394
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 356,
+      "y": 173,
+      "timestamp": 1796516144788,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 72356,
+        "point3d": {
+          "x": 0.5689,
+          "y": 0.0283,
+          "z": -0.4795
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 422,
+      "y": 235,
+      "timestamp": 1796516145466,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 409,
+      "y": 326,
+      "timestamp": 1796516145958,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 89569,
+        "point3d": {
+          "x": 0.6906,
+          "y": -0.5544,
+          "z": -0.6416
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 301,
+      "y": 313,
+      "timestamp": 1796516146359,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 86022,
+        "point3d": {
+          "x": 0.6744,
+          "y": -0.513,
+          "z": -0.2362
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 207,
+      "y": 289,
+      "timestamp": 1796516147030,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 82830,
+        "point3d": {
+          "x": 0.6436,
+          "y": -0.4264,
+          "z": 0.1313
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 202,
+      "y": 192,
+      "timestamp": 1796516147602,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 71771,
+        "point3d": {
+          "x": 0.5697,
+          "y": -0.0509,
+          "z": 0.1547
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 198,
+      "y": 118,
+      "timestamp": 1796516148049,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 75436,
+        "point3d": {
+          "x": 0.5955,
+          "y": 0.2506,
+          "z": 0.1689
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 312,
+      "y": 224,
+      "timestamp": 1796516148471,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 74807,
+        "point3d": {
+          "x": 0.5826,
+          "y": -0.1797,
+          "z": -0.2957
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 286,
+      "y": 114,
+      "timestamp": 1796516148777,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 78288,
+        "point3d": {
+          "x": 0.599,
+          "y": 0.2667,
+          "z": -0.1871
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-06T00:16:57.824Z"
+}
