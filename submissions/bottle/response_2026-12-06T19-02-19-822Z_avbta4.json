@@ -1,0 +1,552 @@
+{
+  "modelSource": "builtin",
+  "shape": "bottle",
+  "objFile": "bottle_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "bottle hold water or drink",
+    "aestheticRating": null
+  },
+  "totalClicks": 34,
+  "totalHits": 33,
+  "faceHits": {
+    "bottle_body_f0": 1,
+    "bottle_body_f62": 1,
+    "bottle_body_f60": 1,
+    "shoulder_f0": 1,
+    "bottle_body_f2": 1,
+    "bottle_body_f58": 1,
+    "shoulder_f58": 1,
+    "neck_f47": 1,
+    "bottle_body_f7": 1,
+    "bottle_body_f3": 1,
+    "bottle_body_f46": 2,
+    "neck_f30": 1,
+    "bottle_body_f50": 1,
+    "bottle_body_f51": 1,
+    "bottle_body_f16": 1,
+    "shoulder_f17": 2,
+    "bottle_body_f19": 1,
+    "bottle_body_f17": 1,
+    "bottle_body_f61": 1,
+    "bottle_body_f5": 1,
+    "bottle_body_f63": 1,
+    "bottle_body_f54": 1,
+    "bottle_body_f48": 1,
+    "bottle_body_f42": 1,
+    "bottle_body_f45": 1,
+    "bottle_body_f10": 1,
+    "bottle_body_f11": 1,
+    "bottle_body_f56": 1,
+    "bottle_body_f6": 1,
+    "bottle_body_f55": 1,
+    "bottle_body_f57": 1
+  },
+  "clicks": [
+    {
+      "view": "front",
+      "x": 254,
+      "y": 188,
+      "timestamp": 1796583703867,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 0,
+        "point3d": {
+          "x": 0.0351,
+          "y": -0.0207,
+          "z": 0.2325
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 227,
+      "y": 262,
+      "timestamp": 1796583704186,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 62,
+        "point3d": {
+          "x": -0.0328,
+          "y": -0.2133,
+          "z": 0.226
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 215,
+      "y": 166,
+      "timestamp": 1796583704474,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 60,
+        "point3d": {
+          "x": -0.0648,
+          "y": 0.0352,
+          "z": 0.2278
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 241,
+      "y": 115,
+      "timestamp": 1796583704698,
+      "hit3d": {
+        "meshName": "shoulder",
+        "faceIndex": 0,
+        "point3d": {
+          "x": 0.0036,
+          "y": 0.1855,
+          "z": 0.119
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 260,
+      "y": 168,
+      "timestamp": 1796583704921,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 2,
+        "point3d": {
+          "x": 0.051,
+          "y": 0.0311,
+          "z": 0.2318
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 195,
+      "y": 230,
+      "timestamp": 1796583705281,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 58,
+        "point3d": {
+          "x": -0.1204,
+          "y": -0.1328,
+          "z": 0.1975
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 223,
+      "y": 114,
+      "timestamp": 1796583705579,
+      "hit3d": {
+        "meshName": "shoulder",
+        "faceIndex": 58,
+        "point3d": {
+          "x": -0.0508,
+          "y": 0.1941,
+          "z": 0.0946
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 240,
+      "y": 60,
+      "timestamp": 1796583705826,
+      "hit3d": {
+        "meshName": "neck",
+        "faceIndex": 47,
+        "point3d": {
+          "x": -0.0009,
+          "y": 0.3574,
+          "z": 0.0799
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 297,
+      "y": 216,
+      "timestamp": 1796583706387,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 7,
+        "point3d": {
+          "x": 0.1554,
+          "y": -0.098,
+          "z": 0.1728
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 267,
+      "y": 267,
+      "timestamp": 1796583706634,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 3,
+        "point3d": {
+          "x": 0.0721,
+          "y": -0.2276,
+          "z": 0.216
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 224,
+      "y": 180,
+      "timestamp": 1796583707114,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 46,
+        "point3d": {
+          "x": -0.2327,
+          "y": -0.0008,
+          "z": -0.0401
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 223,
+      "y": 88,
+      "timestamp": 1796583707346,
+      "hit3d": {
+        "meshName": "neck",
+        "faceIndex": 30,
+        "point3d": {
+          "x": -0.0603,
+          "y": 0.2794,
+          "z": -0.0517
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 258,
+      "y": 202,
+      "timestamp": 1796583707530,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 50,
+        "point3d": {
+          "x": -0.2296,
+          "y": -0.0568,
+          "z": 0.0477
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 268,
+      "y": 270,
+      "timestamp": 1796583707713,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 51,
+        "point3d": {
+          "x": -0.2155,
+          "y": -0.2358,
+          "z": 0.0727
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 241,
+      "y": 208,
+      "timestamp": 1796583708530,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 16,
+        "point3d": {
+          "x": 0.2339,
+          "y": -0.0724,
+          "z": -0.0027
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 241,
+      "y": 139,
+      "timestamp": 1796583708746,
+      "hit3d": {
+        "meshName": "shoulder",
+        "faceIndex": 17,
+        "point3d": {
+          "x": 0.2227,
+          "y": 0.1078,
+          "z": -0.0027
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 249,
+      "y": 140,
+      "timestamp": 1796583708938,
+      "hit3d": {
+        "meshName": "shoulder",
+        "faceIndex": 17,
+        "point3d": {
+          "x": 0.2266,
+          "y": 0.1034,
+          "z": -0.0227
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 272,
+      "y": 258,
+      "timestamp": 1796583709123,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 19,
+        "point3d": {
+          "x": 0.2133,
+          "y": -0.2039,
+          "z": -0.0839
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 253,
+      "y": 285,
+      "timestamp": 1796583709314,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 17,
+        "point3d": {
+          "x": 0.2237,
+          "y": -0.2741,
+          "z": -0.0349
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 217,
+      "y": 301,
+      "timestamp": 1796583715866,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 61,
+        "point3d": {
+          "x": -0.0615,
+          "y": -0.3167,
+          "z": 0.216
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 278,
+      "y": 310,
+      "timestamp": 1796583716147,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 5,
+        "point3d": {
+          "x": 0.1021,
+          "y": -0.3467,
+          "z": 0.1988
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 235,
+      "y": 333,
+      "timestamp": 1796583716554,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 63,
+        "point3d": {
+          "x": -0.0129,
+          "y": -0.3995,
+          "z": 0.2215
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 167,
+      "y": 268,
+      "timestamp": 1796583716986,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 291,
+      "y": 166,
+      "timestamp": 1796583717739,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 54,
+        "point3d": {
+          "x": -0.1946,
+          "y": 0.0364,
+          "z": 0.1362
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 249,
+      "y": 153,
+      "timestamp": 1796583718012,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 48,
+        "point3d": {
+          "x": -0.2368,
+          "y": 0.0706,
+          "z": 0.0235
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 197,
+      "y": 288,
+      "timestamp": 1796583718274,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 42,
+        "point3d": {
+          "x": -0.1935,
+          "y": -0.2906,
+          "z": -0.1162
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 220,
+      "y": 251,
+      "timestamp": 1796583718594,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 45,
+        "point3d": {
+          "x": -0.2235,
+          "y": -0.1857,
+          "z": -0.0525
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 229,
+      "y": 237,
+      "timestamp": 1796583718930,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 46,
+        "point3d": {
+          "x": -0.2287,
+          "y": -0.1488,
+          "z": -0.0282
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 309,
+      "y": 186,
+      "timestamp": 1796583720723,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 10,
+        "point3d": {
+          "x": 0.1968,
+          "y": -0.0184,
+          "z": 0.1301
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 312,
+      "y": 207,
+      "timestamp": 1796583720898,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 11,
+        "point3d": {
+          "x": 0.2116,
+          "y": -0.0778,
+          "z": 0.0981
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 184,
+      "y": 177,
+      "timestamp": 1796583721266,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 56,
+        "point3d": {
+          "x": -0.1517,
+          "y": 0.0075,
+          "z": 0.1806
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 297,
+      "y": 149,
+      "timestamp": 1796583721618,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 6,
+        "point3d": {
+          "x": 0.154,
+          "y": 0.0829,
+          "z": 0.182
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 183,
+      "y": 341,
+      "timestamp": 1796583722515,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 55,
+        "point3d": {
+          "x": -0.1602,
+          "y": -0.4488,
+          "z": 0.1515
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 186,
+      "y": 298,
+      "timestamp": 1796583722835,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 57,
+        "point3d": {
+          "x": -0.1493,
+          "y": -0.3233,
+          "z": 0.1676
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-06T19:02:19.554Z"
+}
