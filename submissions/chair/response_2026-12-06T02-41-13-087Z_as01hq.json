@@ -1,0 +1,126 @@
+{
+  "modelSource": "builtin",
+  "shape": "chair",
+  "objFile": "chair_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 3
+  },
+  "totalClicks": 8,
+  "totalHits": 6,
+  "faceHits": {
+    "backrest_f9": 4,
+    "arm_sup_l_f5": 1,
+    "seat_f3": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 187,
+      "y": 146,
+      "timestamp": 1796524846522,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 9,
+        "point3d": {
+          "x": 0.0806,
+          "y": 0.1729,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 274,
+      "y": 155,
+      "timestamp": 1796524847925,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 9,
+        "point3d": {
+          "x": 0.1897,
+          "y": 0.1365,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 183,
+      "y": 170,
+      "timestamp": 1796524849431,
+      "hit3d": {
+        "meshName": "arm_sup_l",
+        "faceIndex": 5,
+        "point3d": {
+          "x": 0.4085,
+          "y": 0.0362,
+          "z": 0.214
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 295,
+      "y": 142,
+      "timestamp": 1796524851393,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 9,
+        "point3d": {
+          "x": -0.0313,
+          "y": 0.1888,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 278,
+      "y": 199,
+      "timestamp": 1796524853270,
+      "hit3d": {
+        "meshName": "seat",
+        "faceIndex": 3,
+        "point3d": {
+          "x": -0.35,
+          "y": -0.0754,
+          "z": 0.1472
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 251,
+      "y": 228,
+      "timestamp": 1796524855333,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 158,
+      "y": 88,
+      "timestamp": 1796524856847,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 302,
+      "y": 93,
+      "timestamp": 1796524858747,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 9,
+        "point3d": {
+          "x": 0.3413,
+          "y": 0.4777,
+          "z": -0.2675
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-06T02:41:12.798Z"
+}
