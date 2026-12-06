@@ -1,0 +1,194 @@
+{
+  "modelSource": "builtin",
+  "shape": "human",
+  "objFile": "human_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 3
+  },
+  "totalClicks": 16,
+  "totalHits": 7,
+  "faceHits": {
+    "l_lower_arm_f17": 1,
+    "head_f869": 1,
+    "pelvis_f483": 1,
+    "pelvis_f435": 1,
+    "head_f1192": 1,
+    "torso_f765": 1,
+    "head_f772": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 258,
+      "y": 237,
+      "timestamp": 1796516286784,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 232,
+      "y": 159,
+      "timestamp": 1796516287359,
+      "hit3d": {
+        "meshName": "l_lower_arm",
+        "faceIndex": 17,
+        "point3d": {
+          "x": -0.4821,
+          "y": 0.1425,
+          "z": -0.0521
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 250,
+      "y": 71,
+      "timestamp": 1796516287893,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 869,
+        "point3d": {
+          "x": -0.1669,
+          "y": 0.82,
+          "z": 0.0756
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 295,
+      "y": 131,
+      "timestamp": 1796516288344,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 198,
+      "y": 275,
+      "timestamp": 1796516288851,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 257,
+      "y": 201,
+      "timestamp": 1796516289260,
+      "hit3d": {
+        "meshName": "pelvis",
+        "faceIndex": 483,
+        "point3d": {
+          "x": -0.2059,
+          "y": -0.1577,
+          "z": 0.1255
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 269,
+      "y": 306,
+      "timestamp": 1796516289555,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 235,
+      "y": 302,
+      "timestamp": 1796516290842,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 243,
+      "y": 199,
+      "timestamp": 1796516291171,
+      "hit3d": {
+        "meshName": "pelvis",
+        "faceIndex": 435,
+        "point3d": {
+          "x": 0.0205,
+          "y": -0.1384,
+          "z": 0.1849
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 230,
+      "y": 87,
+      "timestamp": 1796516291571,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 1192,
+        "point3d": {
+          "x": -0.0743,
+          "y": 0.7167,
+          "z": 0.0817
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 212,
+      "y": 293,
+      "timestamp": 1796516292811,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 304,
+      "y": 205,
+      "timestamp": 1796516293364,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 277,
+      "y": 255,
+      "timestamp": 1796516293917,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 278,
+      "y": 302,
+      "timestamp": 1796516294361,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 231,
+      "y": 156,
+      "timestamp": 1796516294640,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 765,
+        "point3d": {
+          "x": 0.3002,
+          "y": 0.1722,
+          "z": 0.0623
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 253,
+      "y": 63,
+      "timestamp": 1796516295055,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 772,
+        "point3d": {
+          "x": 0.1681,
+          "y": 0.8815,
+          "z": -0.0997
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-06T00:18:17.649Z"
+}
