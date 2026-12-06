@@ -1,0 +1,129 @@
+{
+  "modelSource": "builtin",
+  "shape": "mug",
+  "objFile": "mug_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 2
+  },
+  "totalClicks": 8,
+  "totalHits": 6,
+  "faceHits": {
+    "cup_body_f90": 1,
+    "cup_body_f10": 1,
+    "cup_body_f6": 1,
+    "cup_body_f30": 1,
+    "cup_body_f28": 1,
+    "cup_body_f68": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 104,
+      "y": 52,
+      "timestamp": 1796525150452,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 346,
+      "y": 71,
+      "timestamp": 1796525151730,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 159,
+      "y": 126,
+      "timestamp": 1796525153611,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 90,
+        "point3d": {
+          "x": -0.2313,
+          "y": 0.1529,
+          "z": 0.2821
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 252,
+      "y": 176,
+      "timestamp": 1796525154254,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 10,
+        "point3d": {
+          "x": 0.0371,
+          "y": 0.0123,
+          "z": 0.2274
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 167,
+      "y": 151,
+      "timestamp": 1796525159291,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 6,
+        "point3d": {
+          "x": -0.0128,
+          "y": 0.1044,
+          "z": 0.2651
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 284,
+      "y": 136,
+      "timestamp": 1796525160449,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 30,
+        "point3d": {
+          "x": 0.1214,
+          "y": 0.1438,
+          "z": -0.1423
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 264,
+      "y": 236,
+      "timestamp": 1796525162117,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 28,
+        "point3d": {
+          "x": 0.1226,
+          "y": -0.1841,
+          "z": -0.0793
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 216,
+      "y": 164,
+      "timestamp": 1796525166889,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 68,
+        "point3d": {
+          "x": -0.4212,
+          "y": 0.0411,
+          "z": -0.0605
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-06T02:46:11.670Z"
+}
