@@ -1,0 +1,70 @@
+{
+  "modelSource": "builtin",
+  "shape": "human",
+  "objFile": "human_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 3
+  },
+  "totalClicks": 6,
+  "totalHits": 1,
+  "faceHits": {
+    "head_f1134": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 282,
+      "y": 164,
+      "timestamp": 1796524627829,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 237,
+      "y": 82,
+      "timestamp": 1796524630491,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 1134,
+        "point3d": {
+          "x": -0.0208,
+          "y": 0.7413,
+          "z": 0.1314
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 145,
+      "y": 216,
+      "timestamp": 1796524633128,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 326,
+      "y": 122,
+      "timestamp": 1796524638005,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 170,
+      "y": 153,
+      "timestamp": 1796524639910,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 190,
+      "y": 172,
+      "timestamp": 1796524642771,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-06T02:37:30.469Z"
+}
