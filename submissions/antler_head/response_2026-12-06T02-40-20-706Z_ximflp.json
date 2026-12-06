@@ -1,0 +1,74 @@
+{
+  "modelSource": "obj",
+  "shape": "antler_head",
+  "objFile": "antler_head_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "It appears to be a face, the kind of base non-descript face a mannequin at a clothing store would have",
+    "aestheticRating": null
+  },
+  "totalClicks": 4,
+  "totalHits": 3,
+  "faceHits": {
+    "antler_head_f3116": 1,
+    "antler_head_f3567": 1,
+    "antler_head_f1281": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 225,
+      "y": 52,
+      "timestamp": 1796524754876,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 241,
+      "y": 136,
+      "timestamp": 1796524758296,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 3116,
+        "point3d": {
+          "x": 0.0064,
+          "y": 0.202,
+          "z": 0.3862
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 229,
+      "y": 144,
+      "timestamp": 1796524760617,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 3567,
+        "point3d": {
+          "x": 0.333,
+          "y": 0.1691,
+          "z": 0.0542
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 179,
+      "y": 210,
+      "timestamp": 1796524762229,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 1281,
+        "point3d": {
+          "x": 0.0535,
+          "y": -0.165,
+          "z": 0.3324
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-06T02:40:20.499Z"
+}
