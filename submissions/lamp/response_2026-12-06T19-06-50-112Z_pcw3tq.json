@@ -1,0 +1,209 @@
+{
+  "modelSource": "obj",
+  "shape": "lamp",
+  "objFile": "lamp_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "lamp",
+    "description": null,
+    "aestheticRating": null
+  },
+  "totalClicks": 13,
+  "totalHits": 11,
+  "faceHits": {
+    "lamp_f4572": 1,
+    "lamp_f6854": 1,
+    "lamp_f1421": 1,
+    "lamp_f1692": 1,
+    "lamp_f1928": 1,
+    "lamp_f1413": 1,
+    "lamp_f1303": 1,
+    "lamp_f7666": 1,
+    "lamp_f7057": 1,
+    "lamp_f5258": 1,
+    "lamp_f2157": 1
+  },
+  "clicks": [
+    {
+      "view": "front",
+      "x": 254,
+      "y": 189,
+      "timestamp": 1796583994559,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 4572,
+        "point3d": {
+          "x": 0.0733,
+          "y": -0.0486,
+          "z": 0.1344
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 236,
+      "y": 268,
+      "timestamp": 1796583994858,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 6854,
+        "point3d": {
+          "x": -0.0228,
+          "y": -0.473,
+          "z": 0.0912
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 204,
+      "y": 258,
+      "timestamp": 1796583995122,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 196,
+      "y": 201,
+      "timestamp": 1796583995402,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 187,
+      "y": 107,
+      "timestamp": 1796583995658,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1421,
+        "point3d": {
+          "x": -0.2649,
+          "y": 0.3646,
+          "z": 0.2255
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 210,
+      "y": 57,
+      "timestamp": 1796583995859,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1692,
+        "point3d": {
+          "x": -0.1505,
+          "y": 0.615,
+          "z": 0.2283
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 230,
+      "y": 39,
+      "timestamp": 1796583996042,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1928,
+        "point3d": {
+          "x": -0.052,
+          "y": 0.7109,
+          "z": 0.2153
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 269,
+      "y": 135,
+      "timestamp": 1796583996377,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1413,
+        "point3d": {
+          "x": 0.1315,
+          "y": 0.2048,
+          "z": 0.4196
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 219,
+      "y": 107,
+      "timestamp": 1796583999497,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1303,
+        "point3d": {
+          "x": -0.3434,
+          "y": 0.3424,
+          "z": -0.0972
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 239,
+      "y": 203,
+      "timestamp": 1796583999753,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 7666,
+        "point3d": {
+          "x": -0.1465,
+          "y": -0.1196,
+          "z": -0.0048
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 239,
+      "y": 249,
+      "timestamp": 1796583999977,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 7057,
+        "point3d": {
+          "x": -0.1579,
+          "y": -0.3553,
+          "z": -0.0047
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 246,
+      "y": 163,
+      "timestamp": 1796584000665,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 5258,
+        "point3d": {
+          "x": 0.0524,
+          "y": 0.0904,
+          "z": -0.0332
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 252,
+      "y": 157,
+      "timestamp": 1796584000922,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 2157,
+        "point3d": {
+          "x": -0.4732,
+          "y": 0.1544,
+          "z": -0.0829
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-06T19:06:49.945Z"
+}
