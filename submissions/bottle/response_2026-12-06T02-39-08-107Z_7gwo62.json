@@ -1,0 +1,202 @@
+{
+  "modelSource": "builtin",
+  "shape": "bottle",
+  "objFile": "bottle_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "After several clicks it appears to be some some sort of container possibly a bottle meant to contain a liquid of some kind, it could also be some sort of industrial equipment",
+    "aestheticRating": null
+  },
+  "totalClicks": 12,
+  "totalHits": 11,
+  "faceHits": {
+    "bottle_body_f62": 1,
+    "bottle_body_f2": 1,
+    "bottle_body_f44": 1,
+    "bottle_body_f50": 1,
+    "bottle_body_f12": 1,
+    "bottle_body_f22": 1,
+    "neck_f11": 1,
+    "neck_f35": 1,
+    "bottle_body_f43": 1,
+    "cap_f37": 1,
+    "bottle_body_f51": 1
+  },
+  "clicks": [
+    {
+      "view": "front",
+      "x": 224,
+      "y": 168,
+      "timestamp": 1796524661654,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 62,
+        "point3d": {
+          "x": -0.0425,
+          "y": 0.0318,
+          "z": 0.2336
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 267,
+      "y": 195,
+      "timestamp": 1796524662987,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 2,
+        "point3d": {
+          "x": 0.0716,
+          "y": -0.0394,
+          "z": 0.223
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 218,
+      "y": 154,
+      "timestamp": 1796524664807,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 44,
+        "point3d": {
+          "x": -0.2317,
+          "y": 0.0674,
+          "z": -0.0556
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 260,
+      "y": 203,
+      "timestamp": 1796524665704,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 50,
+        "point3d": {
+          "x": -0.2285,
+          "y": -0.0605,
+          "z": 0.051
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 215,
+      "y": 146,
+      "timestamp": 1796524667037,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 12,
+        "point3d": {
+          "x": 0.2296,
+          "y": 0.0889,
+          "z": 0.0652
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 300,
+      "y": 165,
+      "timestamp": 1796524668146,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 22,
+        "point3d": {
+          "x": 0.1718,
+          "y": 0.0414,
+          "z": -0.1643
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 240,
+      "y": 92,
+      "timestamp": 1796524670464,
+      "hit3d": {
+        "meshName": "neck",
+        "faceIndex": 11,
+        "point3d": {
+          "x": 0.0798,
+          "y": 0.2617,
+          "z": 0.0013
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 238,
+      "y": 78,
+      "timestamp": 1796524674628,
+      "hit3d": {
+        "meshName": "neck",
+        "faceIndex": 35,
+        "point3d": {
+          "x": -0.0791,
+          "y": 0.3027,
+          "z": -0.0068
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 199,
+      "y": 297,
+      "timestamp": 1796524676116,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 43,
+        "point3d": {
+          "x": -0.1965,
+          "y": -0.3123,
+          "z": -0.109
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 246,
+      "y": 32,
+      "timestamp": 1796524678406,
+      "hit3d": {
+        "meshName": "cap",
+        "faceIndex": 37,
+        "point3d": {
+          "x": -0.0877,
+          "y": 0.4386,
+          "z": 0.0176
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 272,
+      "y": 115,
+      "timestamp": 1796524679424,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 275,
+      "y": 158,
+      "timestamp": 1796524680198,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 51,
+        "point3d": {
+          "x": -0.2207,
+          "y": 0.0574,
+          "z": 0.0909
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-06T02:39:07.860Z"
+}
