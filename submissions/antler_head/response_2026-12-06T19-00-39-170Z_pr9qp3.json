@@ -1,0 +1,243 @@
+{
+  "modelSource": "obj",
+  "shape": "antler_head",
+  "objFile": "antler_head_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "head",
+    "description": null,
+    "aestheticRating": null
+  },
+  "totalClicks": 14,
+  "totalHits": 14,
+  "faceHits": {
+    "antler_head_f27013": 1,
+    "antler_head_f20537": 1,
+    "antler_head_f23932": 1,
+    "antler_head_f19005": 1,
+    "antler_head_f27873": 1,
+    "antler_head_f9447": 1,
+    "antler_head_f32741": 1,
+    "antler_head_f1012": 1,
+    "antler_head_f11495": 1,
+    "antler_head_f8440": 1,
+    "antler_head_f12745": 1,
+    "antler_head_f7974": 1,
+    "antler_head_f21894": 1,
+    "antler_head_f7084": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 209,
+      "y": 166,
+      "timestamp": 1796583613080,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 27013,
+        "point3d": {
+          "x": -0.3204,
+          "y": 0.0644,
+          "z": -0.1491
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 250,
+      "y": 232,
+      "timestamp": 1796583613999,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 20537,
+        "point3d": {
+          "x": -0.2344,
+          "y": -0.2584,
+          "z": 0.0485
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 254,
+      "y": 145,
+      "timestamp": 1796583614453,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 23932,
+        "point3d": {
+          "x": -0.3291,
+          "y": 0.165,
+          "z": 0.0677
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 284,
+      "y": 163,
+      "timestamp": 1796583615141,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 19005,
+        "point3d": {
+          "x": 0.214,
+          "y": 0.0799,
+          "z": 0.2974
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 224,
+      "y": 106,
+      "timestamp": 1796583615640,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 27873,
+        "point3d": {
+          "x": -0.0771,
+          "y": 0.3492,
+          "z": 0.3454
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 252,
+      "y": 185,
+      "timestamp": 1796583616326,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 9447,
+        "point3d": {
+          "x": 0.0586,
+          "y": -0.0222,
+          "z": 0.3432
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 198,
+      "y": 224,
+      "timestamp": 1796583617798,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 32741,
+        "point3d": {
+          "x": -0.2214,
+          "y": -0.2318,
+          "z": 0.136
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 301,
+      "y": 235,
+      "timestamp": 1796583618597,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 1012,
+        "point3d": {
+          "x": 0.1206,
+          "y": -0.2897,
+          "z": -0.321
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 234,
+      "y": 135,
+      "timestamp": 1796583619071,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 11495,
+        "point3d": {
+          "x": 0.4081,
+          "y": 0.2061,
+          "z": 0.0276
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 264,
+      "y": 238,
+      "timestamp": 1796583619446,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 8440,
+        "point3d": {
+          "x": 0.2008,
+          "y": -0.2937,
+          "z": -0.1234
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 216,
+      "y": 197,
+      "timestamp": 1796583619766,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 12745,
+        "point3d": {
+          "x": 0.2852,
+          "y": -0.0819,
+          "z": 0.118
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 281,
+      "y": 125,
+      "timestamp": 1796583620870,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 7974,
+        "point3d": {
+          "x": 0.2085,
+          "y": 0.2757,
+          "z": -0.2073
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 213,
+      "y": 180,
+      "timestamp": 1796583628176,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 21894,
+        "point3d": {
+          "x": -0.1281,
+          "y": -0.0007,
+          "z": 0.3317
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 286,
+      "y": 129,
+      "timestamp": 1796583628695,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 7084,
+        "point3d": {
+          "x": 0.218,
+          "y": 0.2447,
+          "z": 0.3257
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-06T19:00:38.219Z"
+}
