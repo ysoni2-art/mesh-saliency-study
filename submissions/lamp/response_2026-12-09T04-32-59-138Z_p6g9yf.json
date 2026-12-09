@@ -1,0 +1,184 @@
+{
+  "modelSource": "obj",
+  "shape": "lamp",
+  "objFile": "lamp_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "It is a lamp with a lamp body and a shade above it.",
+    "aestheticRating": null
+  },
+  "totalClicks": 12,
+  "totalHits": 9,
+  "faceHits": {
+    "lamp_f4575": 1,
+    "lamp_f6971": 1,
+    "lamp_f7342": 1,
+    "lamp_f7333": 1,
+    "lamp_f6694": 1,
+    "lamp_f6621": 1,
+    "lamp_f1640": 1,
+    "lamp_f1392": 1,
+    "lamp_f1303": 1
+  },
+  "clicks": [
+    {
+      "view": "right",
+      "x": 247,
+      "y": 189,
+      "timestamp": 1796790732846,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 4575,
+        "point3d": {
+          "x": 0.1484,
+          "y": -0.0486,
+          "z": -0.0378
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 212,
+      "y": 194,
+      "timestamp": 1796790734464,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 220,
+      "y": 163,
+      "timestamp": 1796790735765,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 229,
+      "y": 256,
+      "timestamp": 1796790737466,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 6971,
+        "point3d": {
+          "x": 0.1051,
+          "y": -0.4049,
+          "z": 0.0605
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 246,
+      "y": 228,
+      "timestamp": 1796790739585,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 7342,
+        "point3d": {
+          "x": 0.0315,
+          "y": -0.2435,
+          "z": 0.2069
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 220,
+      "y": 227,
+      "timestamp": 1796790741301,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 7333,
+        "point3d": {
+          "x": -0.182,
+          "y": -0.2386,
+          "z": -0.1007
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 280,
+      "y": 279,
+      "timestamp": 1796790743378,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 242,
+      "y": 284,
+      "timestamp": 1796790745143,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 6694,
+        "point3d": {
+          "x": 0.0084,
+          "y": -0.5585,
+          "z": 0.0868
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 231,
+      "y": 290,
+      "timestamp": 1796790749280,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 6621,
+        "point3d": {
+          "x": -0.0785,
+          "y": -0.5942,
+          "z": -0.0474
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 240,
+      "y": 127,
+      "timestamp": 1796790751172,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1640,
+        "point3d": {
+          "x": 0.4163,
+          "y": 0.2383,
+          "z": 0.0022
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 242,
+      "y": 129,
+      "timestamp": 1796790753963,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1392,
+        "point3d": {
+          "x": 0.007,
+          "y": 0.2306,
+          "z": 0.4214
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 213,
+      "y": 106,
+      "timestamp": 1796790756033,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1303,
+        "point3d": {
+          "x": -0.3296,
+          "y": 0.3532,
+          "z": -0.13
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-09T04:32:58.866Z"
+}
