@@ -1,0 +1,201 @@
+{
+  "modelSource": "builtin",
+  "shape": "bottle",
+  "objFile": "bottle_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "It is a bottle with a long neck and a symmetrical body.",
+    "aestheticRating": null
+  },
+  "totalClicks": 12,
+  "totalHits": 11,
+  "faceHits": {
+    "bottle_body_f14": 1,
+    "shoulder_f17": 1,
+    "neck_f14": 1,
+    "bottle_body_f16": 1,
+    "bottle_body_f60": 2,
+    "cap_f0": 1,
+    "bottle_body_f45": 1,
+    "bottle_body_f46": 1,
+    "shoulder_f47": 1,
+    "neck_f30": 1
+  },
+  "clicks": [
+    {
+      "view": "right",
+      "x": 235,
+      "y": 194,
+      "timestamp": 1796790880084,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 14,
+        "point3d": {
+          "x": 0.2341,
+          "y": -0.036,
+          "z": 0.0133
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 243,
+      "y": 130,
+      "timestamp": 1796790881194,
+      "hit3d": {
+        "meshName": "shoulder",
+        "faceIndex": 17,
+        "point3d": {
+          "x": 0.1874,
+          "y": 0.1339,
+          "z": -0.007
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 249,
+      "y": 65,
+      "timestamp": 1796790882001,
+      "hit3d": {
+        "meshName": "neck",
+        "faceIndex": 14,
+        "point3d": {
+          "x": 0.0749,
+          "y": 0.3431,
+          "z": -0.0263
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 241,
+      "y": 253,
+      "timestamp": 1796790883403,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 16,
+        "point3d": {
+          "x": 0.2298,
+          "y": -0.1887,
+          "z": -0.0027
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 217,
+      "y": 216,
+      "timestamp": 1796790884945,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 60,
+        "point3d": {
+          "x": -0.0605,
+          "y": -0.0929,
+          "z": 0.2244
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 209,
+      "y": 168,
+      "timestamp": 1796790885879,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 60,
+        "point3d": {
+          "x": -0.0808,
+          "y": 0.0323,
+          "z": 0.2228
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 203,
+      "y": 98,
+      "timestamp": 1796790886744,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 240,
+      "y": 29,
+      "timestamp": 1796790887847,
+      "hit3d": {
+        "meshName": "cap",
+        "faceIndex": 0,
+        "point3d": {
+          "x": 0,
+          "y": 0.4439,
+          "z": 0.09
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 220,
+      "y": 247,
+      "timestamp": 1796790889632,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 45,
+        "point3d": {
+          "x": -0.2243,
+          "y": -0.1736,
+          "z": -0.0511
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 230,
+      "y": 206,
+      "timestamp": 1796790890505,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 46,
+        "point3d": {
+          "x": -0.2317,
+          "y": -0.0682,
+          "z": -0.0267
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 233,
+      "y": 133,
+      "timestamp": 1796790891330,
+      "hit3d": {
+        "meshName": "shoulder",
+        "faceIndex": 47,
+        "point3d": {
+          "x": -0.1993,
+          "y": 0.1241,
+          "z": -0.0193
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 223,
+      "y": 70,
+      "timestamp": 1796790892138,
+      "hit3d": {
+        "meshName": "neck",
+        "faceIndex": 30,
+        "point3d": {
+          "x": -0.0616,
+          "y": 0.333,
+          "z": -0.05
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-09T04:35:13.811Z"
+}
