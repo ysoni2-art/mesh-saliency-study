@@ -1,0 +1,63 @@
+{
+  "modelSource": "builtin",
+  "shape": "chair",
+  "objFile": "chair_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "Side table. From photo right, I can see the legs and the top of the table, as well as a cubby to put possibly a magazine.",
+    "aestheticRating": null
+  },
+  "totalClicks": 5,
+  "totalHits": 1,
+  "faceHits": {
+    "seat_f1": 1
+  },
+  "clicks": [
+    {
+      "view": "right",
+      "x": 305,
+      "y": 192,
+      "timestamp": 1796790542717,
+      "hit3d": {
+        "meshName": "seat",
+        "faceIndex": 1,
+        "point3d": {
+          "x": 0.35,
+          "y": -0.0487,
+          "z": -0.2535
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 400,
+      "y": 258,
+      "timestamp": 1796790555315,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 369,
+      "y": 213,
+      "timestamp": 1796790557567,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 411,
+      "y": 127,
+      "timestamp": 1796790559441,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 179,
+      "y": 104,
+      "timestamp": 1796790561050,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-09T04:30:15.507Z"
+}
