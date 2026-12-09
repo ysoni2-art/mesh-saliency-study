@@ -1,0 +1,240 @@
+{
+  "modelSource": "builtin",
+  "shape": "mug",
+  "objFile": "mug_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 5
+  },
+  "totalClicks": 15,
+  "totalHits": 13,
+  "faceHits": {
+    "handle_f257": 1,
+    "cup_body_f2": 1,
+    "cup_body_f70": 1,
+    "handle_f371": 1,
+    "cup_body_f5": 1,
+    "cup_body_f69": 2,
+    "handle_f541": 1,
+    "rim_f47": 1,
+    "cup_body_f10": 1,
+    "handle_f780": 1,
+    "handle_f505": 1,
+    "handle_f311": 1
+  },
+  "clicks": [
+    {
+      "view": "right",
+      "x": 232,
+      "y": 160,
+      "timestamp": 1796790694165,
+      "hit3d": {
+        "meshName": "handle",
+        "faceIndex": 257,
+        "point3d": {
+          "x": 0.4192,
+          "y": 0.0504,
+          "z": 0.0206
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 212,
+      "y": 169,
+      "timestamp": 1796790695739,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 2,
+        "point3d": {
+          "x": -0.0797,
+          "y": 0.031,
+          "z": 0.2821
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 228,
+      "y": 168,
+      "timestamp": 1796790697163,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 70,
+        "point3d": {
+          "x": -0.4256,
+          "y": 0.0308,
+          "z": -0.0295
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 240,
+      "y": 217,
+      "timestamp": 1796790699031,
+      "hit3d": {
+        "meshName": "handle",
+        "faceIndex": 371,
+        "point3d": {
+          "x": 0.4628,
+          "y": -0.0889,
+          "z": 0.0012
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 224,
+      "y": 231,
+      "timestamp": 1796790701019,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 5,
+        "point3d": {
+          "x": -0.0452,
+          "y": -0.1492,
+          "z": 0.259
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 225,
+      "y": 231,
+      "timestamp": 1796790702476,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 69,
+        "point3d": {
+          "x": -0.4134,
+          "y": -0.1288,
+          "z": -0.0377
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 247,
+      "y": 298,
+      "timestamp": 1796790704661,
+      "hit3d": {
+        "meshName": "handle",
+        "faceIndex": 541,
+        "point3d": {
+          "x": 0.4406,
+          "y": -0.2882,
+          "z": -0.0177
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 197,
+      "y": 102,
+      "timestamp": 1796790707085,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 241,
+      "y": 96,
+      "timestamp": 1796790708575,
+      "hit3d": {
+        "meshName": "rim",
+        "faceIndex": 47,
+        "point3d": {
+          "x": -0.4625,
+          "y": 0.2,
+          "z": 0.0012
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 210,
+      "y": 70,
+      "timestamp": 1796790711701,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 249,
+      "y": 284,
+      "timestamp": 1796790714036,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 10,
+        "point3d": {
+          "x": 0.0285,
+          "y": -0.3179,
+          "z": 0.2036
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 223,
+      "y": 304,
+      "timestamp": 1796790716216,
+      "hit3d": {
+        "meshName": "cup_body",
+        "faceIndex": 69,
+        "point3d": {
+          "x": -0.3989,
+          "y": -0.3168,
+          "z": -0.0422
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 305,
+      "y": 275,
+      "timestamp": 1796790718515,
+      "hit3d": {
+        "meshName": "handle",
+        "faceIndex": 780,
+        "point3d": {
+          "x": 0.2286,
+          "y": -0.3319,
+          "z": 0.0303
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 363,
+      "y": 250,
+      "timestamp": 1796790720418,
+      "hit3d": {
+        "meshName": "handle",
+        "faceIndex": 505,
+        "point3d": {
+          "x": 0.4272,
+          "y": -0.2434,
+          "z": 0.0387
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 366,
+      "y": 185,
+      "timestamp": 1796790721615,
+      "hit3d": {
+        "meshName": "handle",
+        "faceIndex": 311,
+        "point3d": {
+          "x": 0.4408,
+          "y": -0.0164,
+          "z": 0.0302
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-09T04:32:06.392Z"
+}
