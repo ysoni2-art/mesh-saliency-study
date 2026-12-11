@@ -1,0 +1,111 @@
+{
+  "modelSource": "obj",
+  "shape": "lamp",
+  "objFile": "lamp_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "Table lamp",
+    "description": null,
+    "aestheticRating": null
+  },
+  "totalClicks": 8,
+  "totalHits": 4,
+  "faceHits": {
+    "lamp_f7318": 1,
+    "lamp_f7362": 1,
+    "lamp_f4641": 1,
+    "lamp_f1258": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 289,
+      "y": 180,
+      "timestamp": 1796952253370,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 313,
+      "y": 248,
+      "timestamp": 1796952261601,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 248,
+      "y": 233,
+      "timestamp": 1796952263684,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 7318,
+        "point3d": {
+          "x": 0.0394,
+          "y": -0.2676,
+          "z": 0.2025
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 320,
+      "y": 208,
+      "timestamp": 1796952266200,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 264,
+      "y": 222,
+      "timestamp": 1796952267244,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 7362,
+        "point3d": {
+          "x": -0.1668,
+          "y": -0.2164,
+          "z": 0.1229
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 202,
+      "y": 239,
+      "timestamp": 1796952268081,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 217,
+      "y": 183,
+      "timestamp": 1796952269260,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 4641,
+        "point3d": {
+          "x": -0.1138,
+          "y": -0.0165,
+          "z": -0.1206
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 247,
+      "y": 133,
+      "timestamp": 1796952270768,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1258,
+        "point3d": {
+          "x": -0.4372,
+          "y": 0.2077,
+          "z": 0.03
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-11T01:24:58.179Z"
+}
