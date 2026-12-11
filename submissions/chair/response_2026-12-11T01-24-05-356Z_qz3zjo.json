@@ -1,0 +1,58 @@
+{
+  "modelSource": "builtin",
+  "shape": "chair",
+  "objFile": "chair_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "Phone",
+    "description": null,
+    "aestheticRating": null
+  },
+  "totalClicks": 3,
+  "totalHits": 2,
+  "faceHits": {
+    "armrest_r_f3": 1,
+    "leg_bl_f20": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 237,
+      "y": 135,
+      "timestamp": 1796952197915,
+      "hit3d": {
+        "meshName": "armrest_r",
+        "faceIndex": 3,
+        "point3d": {
+          "x": -0.41,
+          "y": 0.1694,
+          "z": -0.0097
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 287,
+      "y": 225,
+      "timestamp": 1796952207403,
+      "hit3d": {
+        "meshName": "leg_bl",
+        "faceIndex": 20,
+        "point3d": {
+          "x": 0.2536,
+          "y": -0.2452,
+          "z": -0.2393
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 255,
+      "y": 239,
+      "timestamp": 1796952216317,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-11T01:24:04.267Z"
+}
