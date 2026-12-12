@@ -1,0 +1,301 @@
+{
+  "modelSource": "obj",
+  "shape": "antler_head",
+  "objFile": "antler_head_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "Looks to be a person's face, maybe an elf/druid type character just by the ears and horns.",
+    "aestheticRating": null
+  },
+  "totalClicks": 21,
+  "totalHits": 15,
+  "faceHits": {
+    "antler_head_f26565": 1,
+    "antler_head_f31752": 1,
+    "antler_head_f32806": 1,
+    "antler_head_f21329": 1,
+    "antler_head_f26858": 1,
+    "antler_head_f35707": 1,
+    "antler_head_f27045": 1,
+    "antler_head_f22429": 1,
+    "antler_head_f25540": 1,
+    "antler_head_f32621": 1,
+    "antler_head_f6599": 1,
+    "antler_head_f8906": 1,
+    "antler_head_f4083": 1,
+    "antler_head_f11585": 1,
+    "antler_head_f2425": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 302,
+      "y": 200,
+      "timestamp": 1797098822096,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 26565,
+        "point3d": {
+          "x": -0.0637,
+          "y": -0.1094,
+          "z": 0.3375
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 142,
+      "y": 88,
+      "timestamp": 1797098823974,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 269,
+      "y": 188,
+      "timestamp": 1797098824963,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 31752,
+        "point3d": {
+          "x": -0.2862,
+          "y": -0.0379,
+          "z": 0.142
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 239,
+      "y": 211,
+      "timestamp": 1797098825572,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 32806,
+        "point3d": {
+          "x": -0.2879,
+          "y": -0.1509,
+          "z": -0.0044
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 253,
+      "y": 258,
+      "timestamp": 1797098826205,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 198,
+      "y": 278,
+      "timestamp": 1797098827198,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 21329,
+        "point3d": {
+          "x": -0.1851,
+          "y": -0.5029,
+          "z": -0.2151
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 176,
+      "y": 230,
+      "timestamp": 1797098828237,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 261,
+      "y": 144,
+      "timestamp": 1797098829385,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 26858,
+        "point3d": {
+          "x": -0.3217,
+          "y": 0.1717,
+          "z": 0.1001
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 295,
+      "y": 108,
+      "timestamp": 1797098830016,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 35707,
+        "point3d": {
+          "x": -0.2121,
+          "y": 0.3618,
+          "z": 0.279
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 319,
+      "y": 143,
+      "timestamp": 1797098831064,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 265,
+      "y": 59,
+      "timestamp": 1797098839435,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 231,
+      "y": 106,
+      "timestamp": 1797098840364,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 27045,
+        "point3d": {
+          "x": -0.2704,
+          "y": 0.3644,
+          "z": -0.0447
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 229,
+      "y": 119,
+      "timestamp": 1797098849333,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 22429,
+        "point3d": {
+          "x": -0.0508,
+          "y": 0.2813,
+          "z": 0.3722
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 182,
+      "y": 155,
+      "timestamp": 1797098850042,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 25540,
+        "point3d": {
+          "x": -0.2902,
+          "y": 0.1264,
+          "z": 0.2145
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 237,
+      "y": 149,
+      "timestamp": 1797098850472,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 32621,
+        "point3d": {
+          "x": -0.0126,
+          "y": 0.1407,
+          "z": 0.383
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 247,
+      "y": 199,
+      "timestamp": 1797098851057,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 6599,
+        "point3d": {
+          "x": 0.0307,
+          "y": -0.0841,
+          "z": 0.4321
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 281,
+      "y": 141,
+      "timestamp": 1797098851443,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 8906,
+        "point3d": {
+          "x": 0.198,
+          "y": 0.1868,
+          "z": 0.3014
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 211,
+      "y": 112,
+      "timestamp": 1797098854229,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 4083,
+        "point3d": {
+          "x": 0.2976,
+          "y": 0.3261,
+          "z": 0.1411
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 161,
+      "y": 166,
+      "timestamp": 1797098854620,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 240,
+      "y": 151,
+      "timestamp": 1797098855071,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 11585,
+        "point3d": {
+          "x": 0.3723,
+          "y": 0.1352,
+          "z": 0.0021
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 219,
+      "y": 221,
+      "timestamp": 1797098855563,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 2425,
+        "point3d": {
+          "x": 0.2546,
+          "y": -0.201,
+          "z": 0.1038
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-12T18:08:18.710Z"
+}
