@@ -1,0 +1,120 @@
+{
+  "modelSource": "obj",
+  "shape": "lamp",
+  "objFile": "lamp_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 2
+  },
+  "totalClicks": 8,
+  "totalHits": 5,
+  "faceHits": {
+    "lamp_f1302": 1,
+    "lamp_f1364": 1,
+    "lamp_f4704": 1,
+    "lamp_f7137": 1,
+    "lamp_f6472": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 240,
+      "y": 113,
+      "timestamp": 1797188377924,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1302,
+        "point3d": {
+          "x": -0.3735,
+          "y": 0.3102,
+          "z": 0.0021
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 314,
+      "y": 106,
+      "timestamp": 1797188379276,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 262,
+      "y": 38,
+      "timestamp": 1797188380210,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 199,
+      "y": 99,
+      "timestamp": 1797188381178,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 1364,
+        "point3d": {
+          "x": -0.2701,
+          "y": 0.3953,
+          "z": -0.1991
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 172,
+      "y": 169,
+      "timestamp": 1797188382155,
+      "hit3d": null
+    },
+    {
+      "view": "left",
+      "x": 250,
+      "y": 169,
+      "timestamp": 1797188383262,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 4704,
+        "point3d": {
+          "x": -0.0251,
+          "y": 0.0599,
+          "z": 0.0556
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 245,
+      "y": 243,
+      "timestamp": 1797188384201,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 7137,
+        "point3d": {
+          "x": -0.1839,
+          "y": -0.3236,
+          "z": 0.0234
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 249,
+      "y": 309,
+      "timestamp": 1797188385218,
+      "hit3d": {
+        "meshName": "lamp",
+        "faceIndex": 6472,
+        "point3d": {
+          "x": -0.1183,
+          "y": -0.6824,
+          "z": 0.046
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-13T18:59:54.503Z"
+}
