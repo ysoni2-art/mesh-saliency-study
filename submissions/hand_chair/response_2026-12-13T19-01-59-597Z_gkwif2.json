@@ -1,0 +1,506 @@
+{
+  "modelSource": "obj",
+  "shape": "hand_chair",
+  "objFile": "hand_chair_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "Is it perhaps meant to be a hand shaped chair? Squarish base, one side could be a thumb as a like, seat handle (whatever you call it, chair arm? It feels weird to say arm when it's a hand). 4 weirdly shaped fingies as the seat back. I anticipate that it would not be comfortable to sit in it.",
+    "aestheticRating": null
+  },
+  "totalClicks": 34,
+  "totalHits": 28,
+  "faceHits": {
+    "hand_chair_f325": 1,
+    "hand_chair_f391": 1,
+    "hand_chair_f247": 1,
+    "hand_chair_f248": 1,
+    "hand_chair_f470": 1,
+    "hand_chair_f554": 1,
+    "hand_chair_f572": 1,
+    "hand_chair_f513": 1,
+    "hand_chair_f376": 1,
+    "hand_chair_f137": 1,
+    "hand_chair_f138": 1,
+    "hand_chair_f139": 1,
+    "hand_chair_f220": 2,
+    "hand_chair_f586": 1,
+    "hand_chair_f266": 2,
+    "hand_chair_f383": 1,
+    "hand_chair_f301": 1,
+    "hand_chair_f374": 1,
+    "hand_chair_f305": 1,
+    "hand_chair_f143": 2,
+    "hand_chair_f421": 1,
+    "hand_chair_f531": 1,
+    "hand_chair_f235": 1,
+    "hand_chair_f335": 1,
+    "hand_chair_f257": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 165,
+      "y": 103,
+      "timestamp": 1797188399339,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 325,
+        "point3d": {
+          "x": -0.3334,
+          "y": 0.3639,
+          "z": -0.3572
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 180,
+      "y": 56,
+      "timestamp": 1797188400409,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 391,
+        "point3d": {
+          "x": -0.3187,
+          "y": 0.5892,
+          "z": -0.2881
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 174,
+      "y": 152,
+      "timestamp": 1797188401489,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 247,
+        "point3d": {
+          "x": -0.334,
+          "y": 0.1303,
+          "z": -0.3117
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 173,
+      "y": 217,
+      "timestamp": 1797188402461,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 248,
+        "point3d": {
+          "x": -0.3593,
+          "y": -0.1721,
+          "z": -0.3138
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 228,
+      "y": 218,
+      "timestamp": 1797188403379,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 470,
+        "point3d": {
+          "x": -0.433,
+          "y": -0.1712,
+          "z": -0.0556
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 252,
+      "y": 165,
+      "timestamp": 1797188404333,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 554,
+        "point3d": {
+          "x": -0.5308,
+          "y": 0.0642,
+          "z": 0.0517
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 265,
+      "y": 104,
+      "timestamp": 1797188405095,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 572,
+        "point3d": {
+          "x": -0.5106,
+          "y": 0.3227,
+          "z": 0.1051
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 277,
+      "y": 221,
+      "timestamp": 1797188406567,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 513,
+        "point3d": {
+          "x": -0.4657,
+          "y": -0.18,
+          "z": 0.1621
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 318,
+      "y": 216,
+      "timestamp": 1797188407399,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 376,
+        "point3d": {
+          "x": -0.3,
+          "y": -0.1711,
+          "z": 0.3761
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 250,
+      "y": 265,
+      "timestamp": 1797188408191,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 137,
+        "point3d": {
+          "x": -0.2894,
+          "y": -0.4113,
+          "z": 0.0461
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 193,
+      "y": 290,
+      "timestamp": 1797188408973,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 138,
+        "point3d": {
+          "x": -0.3191,
+          "y": -0.5224,
+          "z": -0.2227
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 287,
+      "y": 314,
+      "timestamp": 1797188409983,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 139,
+        "point3d": {
+          "x": -0.2842,
+          "y": -0.6523,
+          "z": 0.2261
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 222,
+      "y": 320,
+      "timestamp": 1797188410597,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 220,
+        "point3d": {
+          "x": -0.287,
+          "y": -0.6779,
+          "z": -0.0869
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 181,
+      "y": 333,
+      "timestamp": 1797188411379,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 220,
+        "point3d": {
+          "x": -0.3115,
+          "y": -0.7347,
+          "z": -0.2827
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 176,
+      "y": 100,
+      "timestamp": 1797188412715,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 165,
+      "y": 152,
+      "timestamp": 1797188413355,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 586,
+        "point3d": {
+          "x": -0.3837,
+          "y": 0.1418,
+          "z": 0.1735
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 223,
+      "y": 166,
+      "timestamp": 1797188413885,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 266,
+        "point3d": {
+          "x": -0.1097,
+          "y": 0.0894,
+          "z": -0.3312
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 289,
+      "y": 161,
+      "timestamp": 1797188414421,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 272,
+      "y": 122,
+      "timestamp": 1797188414981,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 383,
+        "point3d": {
+          "x": 0.2028,
+          "y": 0.3617,
+          "z": -0.2588
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 223,
+      "y": 120,
+      "timestamp": 1797188415495,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 266,
+        "point3d": {
+          "x": -0.1091,
+          "y": 0.3882,
+          "z": -0.3186
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 349,
+      "y": 187,
+      "timestamp": 1797188416307,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 296,
+      "y": 235,
+      "timestamp": 1797188417079,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 301,
+        "point3d": {
+          "x": 0.2466,
+          "y": -0.2423,
+          "z": 0.45
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 237,
+      "y": 216,
+      "timestamp": 1797188417669,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 374,
+        "point3d": {
+          "x": -0.0144,
+          "y": -0.1561,
+          "z": 0.4629
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 181,
+      "y": 224,
+      "timestamp": 1797188418233,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 305,
+        "point3d": {
+          "x": -0.2726,
+          "y": -0.2004,
+          "z": 0.3908
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 196,
+      "y": 272,
+      "timestamp": 1797188418803,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 143,
+        "point3d": {
+          "x": -0.2133,
+          "y": -0.4406,
+          "z": 0.3056
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 249,
+      "y": 280,
+      "timestamp": 1797188419323,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 143,
+        "point3d": {
+          "x": 0.0427,
+          "y": -0.4716,
+          "z": 0.3383
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 224,
+      "y": 74,
+      "timestamp": 1797188420115,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 421,
+        "point3d": {
+          "x": -0.0993,
+          "y": 0.6719,
+          "z": -0.2938
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 285,
+      "y": 62,
+      "timestamp": 1797188420609,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 311,
+      "y": 88,
+      "timestamp": 1797188421129,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 531,
+        "point3d": {
+          "x": 0.4421,
+          "y": 0.5748,
+          "z": -0.252
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 330,
+      "y": 143,
+      "timestamp": 1797188421749,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 298,
+      "y": 284,
+      "timestamp": 1797188422863,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 235,
+        "point3d": {
+          "x": 0.2727,
+          "y": -0.4857,
+          "z": 0.3581
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 244,
+      "y": 73,
+      "timestamp": 1797188516429,
+      "hit3d": null
+    },
+    {
+      "view": "right",
+      "x": 303,
+      "y": 95,
+      "timestamp": 1797188517251,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 335,
+        "point3d": {
+          "x": 0.4805,
+          "y": 0.3704,
+          "z": -0.276
+        }
+      }
+    },
+    {
+      "view": "right",
+      "x": 317,
+      "y": 58,
+      "timestamp": 1797188518129,
+      "hit3d": {
+        "meshName": "hand_chair",
+        "faceIndex": 257,
+        "point3d": {
+          "x": 0.526,
+          "y": 0.517,
+          "z": -0.3266
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-13T19:01:59.349Z"
+}
