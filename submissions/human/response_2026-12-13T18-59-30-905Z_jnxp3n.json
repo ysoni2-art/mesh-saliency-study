@@ -1,0 +1,106 @@
+{
+  "modelSource": "builtin",
+  "shape": "human",
+  "objFile": "human_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "person",
+    "description": null,
+    "aestheticRating": null
+  },
+  "totalClicks": 6,
+  "totalHits": 5,
+  "faceHits": {
+    "torso_f925": 1,
+    "head_f864": 1,
+    "l_knee_f339": 1,
+    "torso_f553": 1,
+    "head_f825": 1
+  },
+  "clicks": [
+    {
+      "view": "left",
+      "x": 231,
+      "y": 174,
+      "timestamp": 1797188348925,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 925,
+        "point3d": {
+          "x": -0.2783,
+          "y": 0.0464,
+          "z": -0.0659
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 243,
+      "y": 67,
+      "timestamp": 1797188354421,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 864,
+        "point3d": {
+          "x": -0.1903,
+          "y": 0.8441,
+          "z": 0.0239
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 235,
+      "y": 274,
+      "timestamp": 1797188356121,
+      "hit3d": {
+        "meshName": "l_knee",
+        "faceIndex": 339,
+        "point3d": {
+          "x": -0.1756,
+          "y": -0.7008,
+          "z": -0.0376
+        }
+      }
+    },
+    {
+      "view": "left",
+      "x": 257,
+      "y": 334,
+      "timestamp": 1797188359777,
+      "hit3d": null
+    },
+    {
+      "view": "front",
+      "x": 213,
+      "y": 130,
+      "timestamp": 1797188365235,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 553,
+        "point3d": {
+          "x": -0.2078,
+          "y": 0.3815,
+          "z": 0.1374
+        }
+      }
+    },
+    {
+      "view": "front",
+      "x": 259,
+      "y": 68,
+      "timestamp": 1797188366415,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 825,
+        "point3d": {
+          "x": 0.1464,
+          "y": 0.8542,
+          "z": 0.1206
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-13T18:59:30.051Z"
+}
