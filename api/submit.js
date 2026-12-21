@@ -46,7 +46,16 @@ export default async function handler(req, res) {
   faceHits,
   clicks,
   submittedAt,
-  objText
+  objText,
+  // version 2 of the study (one task per page)
+  study,
+  task,
+  views,
+  sessionId,
+  objectIndex,
+  objectsTotal,
+  timeOnObjectMs,
+  firstClickMs
 } = req.body || {};
 
 console.log(
@@ -112,6 +121,10 @@ console.log(
 
     if (modelSource === 'uploaded') {
       responseFolder = 'custom/responses';
+    } else if (study === 'v2') {
+      // version 2: submissions_v2/<task>/<shape>/
+      responseFolder =
+        `submissions_v2/${safeName(task || 'unknown')}/${safeName(shape || 'unknown')}`;
     } else {
       const safeShape =
         safeName(shape || 'unknown');
@@ -163,6 +176,20 @@ console.log(
         submittedAt ||
         new Date().toISOString()
     };
+
+    // version 2 keeps a few more fields (the first study's files stay exactly as before)
+    if (study === 'v2') {
+      Object.assign(responseData, {
+        study: 'v2',
+        task: task || null,
+        views: Array.isArray(views) ? views : null,
+        sessionId: sessionId || null,
+        objectIndex: objectIndex || null,
+        objectsTotal: objectsTotal || null,
+        timeOnObjectMs: typeof timeOnObjectMs === 'number' ? timeOnObjectMs : null,
+        firstClickMs: typeof firstClickMs === 'number' ? firstClickMs : null
+      });
+    }
 
     // --------------------------------------------------
     // CONVERT JSON TO BASE64
