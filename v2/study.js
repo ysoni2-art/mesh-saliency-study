@@ -26,13 +26,13 @@ var VIEW_DEFS = {
 
 var TASKS = {
   free:     { title:'Free viewing', button:'Done with this object',
-              instructions:'Look at the object in any way you like. Click on the views to uncover small circles and explore the shape. There is no question to answer. When you have seen enough, press the button below.' },
+              instructions:'Look at the object in any way you like. Click on the views to uncover parts of the shape and explore it. When you have seen enough, press the button below.' },
   object:   { title:'What is the object?', button:'Submit my answer',
-              instructions:'Click on the views to uncover small circles of the shape, then answer the question. Click as much as you need, but not more than you need to answer.' },
+              instructions:'Click on the views to uncover parts of the shape, then answer the question. Click as much as you need, but not more than you need to answer the question.' },
   describe: { title:'Describe the object', button:'Submit my answer',
-              instructions:'Click on the views to uncover small circles of the shape, then answer the question. Click as much as you need, but not more than you need to answer.' },
+              instructions:'Click on the views to uncover parts of the shape, then answer the question. Click as much as you need, but not more than you need to answer the question.' },
   rating:   { title:'How aesthetic is the object?', button:'Submit my answer',
-              instructions:'Click on the views to uncover small circles of the shape, then answer the question. Click as much as you need, but not more than you need to answer.' }
+              instructions:'Click on the views to uncover parts of the shape, then answer the question. Click as much as you need, but not more than you need to answer the question.' }
 };
 
 var CANVAS_W = 480, CANVAS_H = 360;
@@ -71,7 +71,7 @@ var SESSION_ID = Math.random().toString(36).slice(2, 10) + Date.now().toString(3
   document.body.innerHTML =
     (TEST_MODE ? '<div id="test-banner">TEST MODE: answers are not saved</div>' : '') +
     '<div id="task-bar"><h2>Mesh Saliency Study: ' + t.title + '</h2>' +
-    '<p>The views start fully covered. Click on a view to uncover a small circle of the 3D shape.</p></div>' +
+    '<p>The views start fully covered. Click on a view to uncover parts of the shape.</p></div>' +
     '<div id="status-bar">Loading...</div>' +
     '<div id="progress-bar"><div id="progress-text"></div><div id="progress-track"><div id="progress-fill"></div></div></div>' +
     '<div id="done-screen"><h2>Thank you, you have finished all the objects!</h2><p>Your responses have been saved. You can close this page now.</p></div>' +

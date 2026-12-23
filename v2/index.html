@@ -9,31 +9,21 @@
     .start h1 { color: #00aaff; font-size: 28px; margin-bottom: 18px; }
     .start p { color: #ccc; font-size: 16px; line-height: 1.6; margin-bottom: 14px; }
     .start button { margin-top: 18px; padding: 12px 30px; background: #00aaff; color: #fff; border: none; border-radius: 6px; font-size: 17px; cursor: pointer; }
-    .review { margin-top: 40px; font-size: 14px; color: #888; }
-    .review a { color: #00aaff; margin: 0 8px; }
   </style>
 </head>
 <body>
 <div class="start">
   <h1>Mesh Saliency Study</h1>
-  <p>You will see several 3D objects, one at a time. Each object starts fully covered. Click on the views to uncover small circles of the shape.</p>
-  <p>You will get one task for all objects. It takes about 10 minutes. No personal information is collected; only your clicks and answers are saved.</p>
+  <p>You will see several 3D objects, one at a time. Each object starts fully covered. Click on the views to uncover parts of the shape.</p>
+  <p>It takes about 10 minutes. No personal information is collected; only your clicks and answers are saved.</p>
   <p>A laptop or desktop computer works best.</p>
   <button id="start">Start</button>
-  <div class="review" id="review" style="display:none">
-    Review links (nothing is saved):
-    <a href="free.html?test=1">Free viewing</a>
-    <a href="object.html?test=1">What is it</a>
-    <a href="describe.html?test=1">Describe</a>
-    <a href="rating.html?test=1">Rating</a>
-  </div>
 </div>
 <script>
 // Each person gets one task. The task with the fewest saved answers is the most likely to be picked.
 var TASK_PAGES = { free:'free.html', object:'object.html', describe:'describe.html', rating:'rating.html' };
 var REPO_TREE_URL = 'https://api.github.com/repos/ysoni2-art/mesh-saliency-study/git/trees/main?recursive=1';
 var params = new URLSearchParams(location.search);
-if(params.get('review') === '1') document.getElementById('review').style.display = 'block';
 
 function pickTask(counts){
   var keys = Object.keys(TASK_PAGES), w = keys.map(function(k){ return 1 / Math.pow((counts[k] || 0) + 1, 2); });
