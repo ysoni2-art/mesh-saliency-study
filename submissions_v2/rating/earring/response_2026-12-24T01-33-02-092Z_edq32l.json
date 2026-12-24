@@ -1,0 +1,486 @@
+{
+  "modelSource": "builtin",
+  "shape": "earring",
+  "objFile": "earring_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 4
+  },
+  "totalClicks": 40,
+  "totalHits": 12,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 177,
+      "y": 208,
+      "timestamp": 1798075963326,
+      "msSinceShown": 11323,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 362,
+      "y": 350,
+      "timestamp": 1798075963696,
+      "msSinceShown": 11693,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 316,
+      "y": 235,
+      "timestamp": 1798075964033,
+      "msSinceShown": 12030,
+      "hit3d": null
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 189,
+      "y": 148,
+      "timestamp": 1798075964383,
+      "msSinceShown": 12380,
+      "hit3d": null
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 201,
+      "y": 138,
+      "timestamp": 1798075964623,
+      "msSinceShown": 12620,
+      "hit3d": null
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 219,
+      "y": 228,
+      "timestamp": 1798075964850,
+      "msSinceShown": 12847,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 219,
+      "y": 228,
+      "timestamp": 1798075965033,
+      "msSinceShown": 13030,
+      "hit3d": null
+    },
+    {
+      "order": 8,
+      "view": "left",
+      "x": 239,
+      "y": 142,
+      "timestamp": 1798075965376,
+      "msSinceShown": 13373,
+      "hit3d": null
+    },
+    {
+      "order": 9,
+      "view": "left",
+      "x": 272,
+      "y": 157,
+      "timestamp": 1798075965734,
+      "msSinceShown": 13731,
+      "hit3d": null
+    },
+    {
+      "order": 10,
+      "view": "left",
+      "x": 272,
+      "y": 163,
+      "timestamp": 1798075965892,
+      "msSinceShown": 13889,
+      "hit3d": null
+    },
+    {
+      "order": 11,
+      "view": "front",
+      "x": 221,
+      "y": 96,
+      "timestamp": 1798075966593,
+      "msSinceShown": 14590,
+      "hit3d": {
+        "meshName": "bead",
+        "faceIndex": 147,
+        "point3d": {
+          "x": -0.091,
+          "y": 0.3907,
+          "z": 0.0675
+        }
+      }
+    },
+    {
+      "order": 12,
+      "view": "front",
+      "x": 210,
+      "y": 163,
+      "timestamp": 1798075966781,
+      "msSinceShown": 14778,
+      "hit3d": null
+    },
+    {
+      "order": 13,
+      "view": "front",
+      "x": 210,
+      "y": 163,
+      "timestamp": 1798075966955,
+      "msSinceShown": 14952,
+      "hit3d": null
+    },
+    {
+      "order": 14,
+      "view": "front",
+      "x": 237,
+      "y": 214,
+      "timestamp": 1798075967196,
+      "msSinceShown": 15193,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 48,
+        "point3d": {
+          "x": -0.015,
+          "y": -0.1592,
+          "z": 0.0825
+        }
+      }
+    },
+    {
+      "order": 15,
+      "view": "front",
+      "x": 238,
+      "y": 225,
+      "timestamp": 1798075967502,
+      "msSinceShown": 15499,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 28,
+        "point3d": {
+          "x": -0.0082,
+          "y": -0.2071,
+          "z": 0.0825
+        }
+      }
+    },
+    {
+      "order": 16,
+      "view": "front",
+      "x": 221,
+      "y": 254,
+      "timestamp": 1798075967708,
+      "msSinceShown": 15705,
+      "hit3d": {
+        "meshName": "frame",
+        "faceIndex": 298,
+        "point3d": {
+          "x": -0.0919,
+          "y": -0.3504,
+          "z": 0.0482
+        }
+      }
+    },
+    {
+      "order": 17,
+      "view": "front",
+      "x": 221,
+      "y": 254,
+      "timestamp": 1798075967904,
+      "msSinceShown": 15901,
+      "hit3d": {
+        "meshName": "frame",
+        "faceIndex": 298,
+        "point3d": {
+          "x": -0.0919,
+          "y": -0.3504,
+          "z": 0.0482
+        }
+      }
+    },
+    {
+      "order": 18,
+      "view": "front",
+      "x": 247,
+      "y": 322,
+      "timestamp": 1798075968494,
+      "msSinceShown": 16491,
+      "hit3d": null
+    },
+    {
+      "order": 19,
+      "view": "front",
+      "x": 247,
+      "y": 322,
+      "timestamp": 1798075968667,
+      "msSinceShown": 16664,
+      "hit3d": null
+    },
+    {
+      "order": 20,
+      "view": "front",
+      "x": 223,
+      "y": 316,
+      "timestamp": 1798075968879,
+      "msSinceShown": 16876,
+      "hit3d": {
+        "meshName": "pearl",
+        "faceIndex": 467,
+        "point3d": {
+          "x": -0.0753,
+          "y": -0.6205,
+          "z": 0.1116
+        }
+      }
+    },
+    {
+      "order": 21,
+      "view": "front",
+      "x": 223,
+      "y": 310,
+      "timestamp": 1798075969119,
+      "msSinceShown": 17116,
+      "hit3d": {
+        "meshName": "pearl",
+        "faceIndex": 418,
+        "point3d": {
+          "x": -0.0751,
+          "y": -0.5921,
+          "z": 0.1162
+        }
+      }
+    },
+    {
+      "order": 22,
+      "view": "front",
+      "x": 194,
+      "y": 216,
+      "timestamp": 1798075969715,
+      "msSinceShown": 17712,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 124,
+        "point3d": {
+          "x": -0.2173,
+          "y": -0.1692,
+          "z": 0.0483
+        }
+      }
+    },
+    {
+      "order": 23,
+      "view": "front",
+      "x": 274,
+      "y": 85,
+      "timestamp": 1798075970250,
+      "msSinceShown": 18247,
+      "hit3d": null
+    },
+    {
+      "order": 24,
+      "view": "front",
+      "x": 240,
+      "y": 42,
+      "timestamp": 1798075970618,
+      "msSinceShown": 18615,
+      "hit3d": null
+    },
+    {
+      "order": 25,
+      "view": "front",
+      "x": 240,
+      "y": 42,
+      "timestamp": 1798075970819,
+      "msSinceShown": 18816,
+      "hit3d": null
+    },
+    {
+      "order": 26,
+      "view": "front",
+      "x": 293,
+      "y": 204,
+      "timestamp": 1798075971215,
+      "msSinceShown": 19212,
+      "hit3d": null
+    },
+    {
+      "order": 27,
+      "view": "front",
+      "x": 266,
+      "y": 151,
+      "timestamp": 1798075971450,
+      "msSinceShown": 19447,
+      "hit3d": null
+    },
+    {
+      "order": 28,
+      "view": "front",
+      "x": 266,
+      "y": 149,
+      "timestamp": 1798075971666,
+      "msSinceShown": 19663,
+      "hit3d": null
+    },
+    {
+      "order": 29,
+      "view": "front",
+      "x": 266,
+      "y": 149,
+      "timestamp": 1798075971867,
+      "msSinceShown": 19864,
+      "hit3d": null
+    },
+    {
+      "order": 30,
+      "view": "top",
+      "x": 205,
+      "y": 85,
+      "timestamp": 1798075972536,
+      "msSinceShown": 20533,
+      "hit3d": null
+    },
+    {
+      "order": 31,
+      "view": "top",
+      "x": 180,
+      "y": 135,
+      "timestamp": 1798075972748,
+      "msSinceShown": 20745,
+      "hit3d": null
+    },
+    {
+      "order": 32,
+      "view": "top",
+      "x": 180,
+      "y": 135,
+      "timestamp": 1798075972916,
+      "msSinceShown": 20913,
+      "hit3d": null
+    },
+    {
+      "order": 33,
+      "view": "top",
+      "x": 267,
+      "y": 170,
+      "timestamp": 1798075973158,
+      "msSinceShown": 21155,
+      "hit3d": null
+    },
+    {
+      "order": 34,
+      "view": "top",
+      "x": 225,
+      "y": 211,
+      "timestamp": 1798075973366,
+      "msSinceShown": 21363,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 38,
+        "point3d": {
+          "x": -0.0228,
+          "y": -0.1717,
+          "z": 0.0825
+        }
+      }
+    },
+    {
+      "order": 35,
+      "view": "top",
+      "x": 225,
+      "y": 211,
+      "timestamp": 1798075973526,
+      "msSinceShown": 21523,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 38,
+        "point3d": {
+          "x": -0.0228,
+          "y": -0.1717,
+          "z": 0.0825
+        }
+      }
+    },
+    {
+      "order": 36,
+      "view": "top",
+      "x": 225,
+      "y": 211,
+      "timestamp": 1798075973735,
+      "msSinceShown": 21732,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 38,
+        "point3d": {
+          "x": -0.0228,
+          "y": -0.1717,
+          "z": 0.0825
+        }
+      }
+    },
+    {
+      "order": 37,
+      "view": "top",
+      "x": 208,
+      "y": 161,
+      "timestamp": 1798075974011,
+      "msSinceShown": 22008,
+      "hit3d": null
+    },
+    {
+      "order": 38,
+      "view": "top",
+      "x": 205,
+      "y": 229,
+      "timestamp": 1798075974226,
+      "msSinceShown": 22223,
+      "hit3d": null
+    },
+    {
+      "order": 39,
+      "view": "top",
+      "x": 205,
+      "y": 229,
+      "timestamp": 1798075974414,
+      "msSinceShown": 22411,
+      "hit3d": null
+    },
+    {
+      "order": 40,
+      "view": "top",
+      "x": 225,
+      "y": 211,
+      "timestamp": 1798075974615,
+      "msSinceShown": 22612,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 38,
+        "point3d": {
+          "x": -0.0228,
+          "y": -0.1717,
+          "z": 0.0825
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-24T01:33:00.591Z",
+  "study": "v2",
+  "task": "rating",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "iken67fgmy0vzvsl",
+  "objectIndex": 1,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 28588,
+  "firstClickMs": 11323
+}
