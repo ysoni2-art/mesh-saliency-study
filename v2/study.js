@@ -75,6 +75,9 @@ var SESSION_ID = Math.random().toString(36).slice(2, 10) + Date.now().toString(3
     '<div id="status-bar">Loading...</div>' +
     '<div id="progress-bar"><div id="progress-text"></div><div id="progress-track"><div id="progress-fill"></div></div></div>' +
     '<div id="done-screen"><h2>Thank you, you have finished all the objects!</h2><p>Your responses have been saved. You can close this page now.</p></div>' +
+    '<div id="attention-screen"><p class="question-label">Please type the word &quot;test&quot; in the box below, then click Next.</p>' +
+    '<input id="attention-input" class="question-input" type="text" autocomplete="off" placeholder="Type here">' +
+    '<div><button id="attention-next">Next</button></div></div>' +
     '<div id="instructions-bar">' + t.instructions + '</div>' +
     (q ? '<div id="participant-bar">' + q + '</div>' : '') +
     '<div id="views-grid" class="views-' + VIEWS.length + '">' + panels + '</div>' +
@@ -155,7 +158,30 @@ function startNewRound(){
   updateProgress();
   loadModel(sessionPlan[sessionIndex]);
 }
-function finishRound(){ sessionIndex++; updateProgress(); setTimeout(startNewRound, 1200); }
+// ── attention check: after ATTENTION_AFTER objects, ask the person to type "test" ──
+var ATTENTION_AFTER = 5;
+var attentionCheck = null;   // saved inside answers of every later submission (and linked by sessionId)
+var STUDY_PARTS = ['instructions-bar','participant-bar','views-grid','bottom-bar'];
+function showAttentionCheck(){
+  STUDY_PARTS.forEach(function(id){ var el = document.getElementById(id); if(el) el.style.display = 'none'; });
+  var box = document.getElementById('attention-screen'), inp = document.getElementById('attention-input');
+  inp.value = ''; box.style.display = 'block'; inp.focus();
+  document.getElementById('status-bar').textContent = 'One short question before the next object.';
+  var t0 = Date.now();
+  document.getElementById('attention-next').onclick = function(){
+    var typed = inp.value;
+    attentionCheck = { afterObject: ATTENTION_AFTER, typed: typed,
+                       passed: typed.trim().toLowerCase() === 'test', msTaken: Date.now() - t0 };
+    box.style.display = 'none';
+    STUDY_PARTS.forEach(function(id){ var el = document.getElementById(id); if(el) el.style.display = ''; });
+    startNewRound();
+  };
+}
+function finishRound(){
+  sessionIndex++; updateProgress();
+  if(sessionIndex === ATTENTION_AFTER && sessionIndex < sessionPlan.length && !attentionCheck){ setTimeout(showAttentionCheck, 1200); return; }
+  setTimeout(startNewRound, 1200);
+}
 
 // ═══════════════════════════════════════════════════════════════════════
 //  THREE.JS SCENE (same lights and material as the first study)
@@ -671,7 +697,7 @@ VIEWS.forEach(function(v){
 function saveData(){
   if(isSubmitting || !modelLoaded) return;
   if(!allClicks.length){ alert('Please click on the covered views to uncover the shape first.'); return; }
-  var answers = { questionType: TASK, objectGuess: null, description: null, aestheticRating: null };
+  var answers = { questionType: TASK, objectGuess: null, description: null, aestheticRating: null, attentionCheck: attentionCheck };
   if(TASK === 'object'){
     answers.objectGuess = document.getElementById('q-object').value.trim();
     if(!answers.objectGuess){ alert('Please answer the question: what is the object?'); return; }

@@ -35,3 +35,8 @@ body { background: #1a1a1a; font-family: Arial, sans-serif; color: white; }
 #done-screen { display: none; text-align: center; padding: 60px 20px; }
 #done-screen h2 { font-size: 26px; color: #00aaff; margin-bottom: 12px; }
 #done-screen p { font-size: 16px; color: #ccc; }
+
+#attention-screen { display: none; max-width: 560px; margin: 60px auto; padding: 30px; text-align: center;
+  background: #333; border-radius: 10px; }
+#attention-screen .question-input { width: 100%; max-width: 320px; margin: 18px auto; display: block; padding: 9px 12px; background: #222; color: #fff; border: 1px solid #666; border-radius: 5px; font-size: 16px; }
+#attention-next { padding: 10px 34px; font-size: 16px; background: #00aaff; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
