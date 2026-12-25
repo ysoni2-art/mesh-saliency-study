@@ -18,8 +18,7 @@ var SHAPE_KEYS = ['human','mug','chair','bottle','antler_head','abstract','hand_
 var DEFAULT_VIEWS = ['left','front','top'];
 var VIEW_DEFS = {
   front: { label:'Front', dir:[0, 0, 1] },
-  // not perfectly left (a flat side view can show only rectangles): 60 degrees round to the left, 15 degrees up
-  left:  { label:'Left (angled)', dir:[-Math.sin(60*Math.PI/180)*Math.cos(15*Math.PI/180), Math.sin(15*Math.PI/180), Math.cos(60*Math.PI/180)*Math.cos(15*Math.PI/180)] },
+  left:  { label:'Left',  dir:[-1, 0, 0] },
   right: { label:'Right', dir:[1, 0, 0] },
   // from above and to the side, looking down at the object: 40 degrees up, 45 degrees round to the right
   top:   { label:'Top (angled)', dir:[Math.sin(Math.PI/4)*Math.cos(40*Math.PI/180), Math.sin(40*Math.PI/180), Math.cos(Math.PI/4)*Math.cos(40*Math.PI/180)] }
@@ -44,6 +43,12 @@ var ZOOM_MULTIPLIER = 1.35;     // camera distance = object size x this
 // ── page options from the link ─────────────────────────────────────────
 var PARAMS = new URLSearchParams(location.search);
 var TEST_MODE = PARAMS.get('test') === '1';     // ?test=1 : nothing is saved (for checking the pages)
+// views changed for ONE shape only. Prof. Lau's lamp: a perfectly left view shows only flat rectangles,
+// so for this lamp the left camera is 60 degrees round to the left and 15 degrees up. All other shapes keep the normal left view.
+var VIEW_OVERRIDES = {
+  fancy_lamp: { left: [-Math.sin(60*Math.PI/180)*Math.cos(15*Math.PI/180), Math.sin(15*Math.PI/180), Math.cos(60*Math.PI/180)*Math.cos(15*Math.PI/180)] }
+};
+function viewDir(v, shape){ var o = VIEW_OVERRIDES[shape]; return (o && o[v]) || VIEW_DEFS[v].dir; }
 var VIEWS = (PARAMS.get('views') || DEFAULT_VIEWS.join(',')).split(',').filter(function(v){ return VIEW_DEFS[v]; });
 if(!VIEWS.length) VIEWS = DEFAULT_VIEWS.slice();
 var TASK = (typeof STUDY_TASK !== 'undefined' && TASKS[STUDY_TASK]) ? STUDY_TASK : 'free';
@@ -203,10 +208,10 @@ VIEWS.forEach(function(v){
   cameras[v] = new THREE.PerspectiveCamera(50, CANVAS_W / CANVAS_H, 0.01, 2000);
   var bub = document.getElementById('bubble-' + v); bub.width = CANVAS_W; bub.height = CANVAS_H;
 });
-function positionCameras(){
+function positionCameras(shape){
   var dist = modelSize * ZOOM_MULTIPLIER;
   VIEWS.forEach(function(v){
-    var d = VIEW_DEFS[v].dir, cam = cameras[v];
+    var d = viewDir(v, shape), cam = cameras[v];
     cam.position.set(d[0]*dist, d[1]*dist, d[2]*dist);
     cam.lookAt(0, 0, 0);
     cam.updateProjectionMatrix();
@@ -644,7 +649,7 @@ function loadModel(shapeName){
     var sz = box.getSize(new THREE.Vector3());
     modelSize = Math.max(sz.x, sz.y, sz.z) * (EXTRA_ZOOM_OUT[shapeName] || 1);
     meshObject = group; scene.add(meshObject);
-    positionCameras();
+    positionCameras(shapeName);
     currentShape = shapeName;
     currentObjName = shapeName + (OBJ_MODELS[shapeName] ? '_obj' : '_procedural');
     currentModelSource = OBJ_MODELS[shapeName] ? 'obj' : 'builtin';
