@@ -12,13 +12,14 @@ var REPO_TREE_URL = 'https://api.github.com/repos/ysoni2-art/mesh-saliency-study
 
 // Objects shown to every person (in an order that puts the least-answered first).
 // To add a downloaded model: put the .obj in models/, add it to OBJ_MODELS below, and add its key here.
-var SHAPE_KEYS = ['human','mug','chair','bottle','antler_head','abstract','hand_chair','lamp','diamond','earring'];
+var SHAPE_KEYS = ['human','mug','chair','bottle','antler_head','abstract','hand_chair','fancy_lamp','diamond','earring'];
 
 // Camera views shown side by side. Change the list to change the views, or add ?views=left,front,right,top to the page link.
 var DEFAULT_VIEWS = ['left','front','top'];
 var VIEW_DEFS = {
   front: { label:'Front', dir:[0, 0, 1] },
-  left:  { label:'Left',  dir:[-1, 0, 0] },
+  // not perfectly left (a flat side view can show only rectangles): 60 degrees round to the left, 15 degrees up
+  left:  { label:'Left (angled)', dir:[-Math.sin(60*Math.PI/180)*Math.cos(15*Math.PI/180), Math.sin(15*Math.PI/180), Math.cos(60*Math.PI/180)*Math.cos(15*Math.PI/180)] },
   right: { label:'Right', dir:[1, 0, 0] },
   // from above and to the side, looking down at the object: 40 degrees up, 45 degrees round to the right
   top:   { label:'Top (angled)', dir:[Math.sin(Math.PI/4)*Math.cos(40*Math.PI/180), Math.sin(40*Math.PI/180), Math.cos(Math.PI/4)*Math.cos(40*Math.PI/180)] }
@@ -515,9 +516,12 @@ var OBJ_MODELS = {
   antler_head: MODEL_DIR + '0011_geometry.obj',
   abstract:    MODEL_DIR + '0026_geometry.obj',
   hand_chair:  MODEL_DIR + '0029_club_chair.obj',
-  lamp:        MODEL_DIR + '0056_table_lamp.obj'
+  lamp:        MODEL_DIR + '0056_table_lamp.obj',
+  fancy_lamp:  MODEL_DIR + 'lamp_003.obj'   // from Prof. Lau, replaces the simple table lamp
 };
 var OBJ_TARGET_SIZE = 1.6;
+// tall models with a big shade close to the camera need the camera a little further away to fit in the view
+var EXTRA_ZOOM_OUT = { fancy_lamp: 1.2 };
 var objCache = {};
 
 function parseOBJ(text){
@@ -638,7 +642,7 @@ function loadModel(shapeName){
     var box = new THREE.Box3().setFromObject(group);
     group.position.sub(box.getCenter(new THREE.Vector3()));
     var sz = box.getSize(new THREE.Vector3());
-    modelSize = Math.max(sz.x, sz.y, sz.z);
+    modelSize = Math.max(sz.x, sz.y, sz.z) * (EXTRA_ZOOM_OUT[shapeName] || 1);
     meshObject = group; scene.add(meshObject);
     positionCameras();
     currentShape = shapeName;
