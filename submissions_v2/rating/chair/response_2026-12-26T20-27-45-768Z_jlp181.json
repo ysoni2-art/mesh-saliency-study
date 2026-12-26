@@ -1,0 +1,217 @@
+{
+  "modelSource": "builtin",
+  "shape": "chair",
+  "objFile": "chair_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 5,
+    "attentionCheck": {
+      "afterObject": 5,
+      "typed": "test",
+      "passed": true,
+      "msTaken": 9158
+    }
+  },
+  "totalClicks": 13,
+  "totalHits": 8,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "front",
+      "x": 134,
+      "y": 78,
+      "timestamp": 1798316846975,
+      "msSinceShown": 1861,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "front",
+      "x": 204,
+      "y": 81,
+      "timestamp": 1798316847636,
+      "msSinceShown": 2522,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 8,
+        "point3d": {
+          "x": -0.1997,
+          "y": 0.546,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "order": 3,
+      "view": "front",
+      "x": 305,
+      "y": 69,
+      "timestamp": 1798316848496,
+      "msSinceShown": 3382,
+      "hit3d": null
+    },
+    {
+      "order": 4,
+      "view": "front",
+      "x": 244,
+      "y": 188,
+      "timestamp": 1798316849765,
+      "msSinceShown": 4651,
+      "hit3d": {
+        "meshName": "seat",
+        "faceIndex": 8,
+        "point3d": {
+          "x": 0.0146,
+          "y": -0.0328,
+          "z": 0.3275
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "front",
+      "x": 153,
+      "y": 169,
+      "timestamp": 1798316850818,
+      "msSinceShown": 5704,
+      "hit3d": {
+        "meshName": "arm_sup_r",
+        "faceIndex": 1,
+        "point3d": {
+          "x": -0.3642,
+          "y": 0.046,
+          "z": 0.2474
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "front",
+      "x": 219,
+      "y": 279,
+      "timestamp": 1798316851785,
+      "msSinceShown": 6671,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "front",
+      "x": 165,
+      "y": 229,
+      "timestamp": 1798316852630,
+      "msSinceShown": 7516,
+      "hit3d": {
+        "meshName": "leg_fr",
+        "faceIndex": 21,
+        "point3d": {
+          "x": -0.3011,
+          "y": -0.1995,
+          "z": 0.306
+        }
+      }
+    },
+    {
+      "order": 8,
+      "view": "front",
+      "x": 164,
+      "y": 89,
+      "timestamp": 1798316853911,
+      "msSinceShown": 8797,
+      "hit3d": null
+    },
+    {
+      "order": 9,
+      "view": "front",
+      "x": 208,
+      "y": 135,
+      "timestamp": 1798316854673,
+      "msSinceShown": 9559,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 8,
+        "point3d": {
+          "x": -0.177,
+          "y": 0.2503,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "order": 10,
+      "view": "front",
+      "x": 172,
+      "y": 308,
+      "timestamp": 1798316856590,
+      "msSinceShown": 11476,
+      "hit3d": {
+        "meshName": "leg_fr",
+        "faceIndex": 1,
+        "point3d": {
+          "x": -0.2726,
+          "y": -0.5139,
+          "z": 0.3105
+        }
+      }
+    },
+    {
+      "order": 11,
+      "view": "front",
+      "x": 196,
+      "y": 192,
+      "timestamp": 1798316859268,
+      "msSinceShown": 14154,
+      "hit3d": {
+        "meshName": "seat",
+        "faceIndex": 8,
+        "point3d": {
+          "x": -0.1767,
+          "y": -0.0492,
+          "z": 0.3275
+        }
+      }
+    },
+    {
+      "order": 12,
+      "view": "front",
+      "x": 322,
+      "y": 162,
+      "timestamp": 1798316860449,
+      "msSinceShown": 15335,
+      "hit3d": null
+    },
+    {
+      "order": 13,
+      "view": "front",
+      "x": 285,
+      "y": 206,
+      "timestamp": 1798316861365,
+      "msSinceShown": 16251,
+      "hit3d": {
+        "meshName": "leg_bl",
+        "faceIndex": 20,
+        "point3d": {
+          "x": 0.2454,
+          "y": -0.1427,
+          "z": -0.2475
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-26T20:27:45.537Z",
+  "study": "v2",
+  "task": "rating",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "bco93cuzmy4v9ppf",
+  "objectIndex": 8,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 20423,
+  "firstClickMs": 1861
+}
