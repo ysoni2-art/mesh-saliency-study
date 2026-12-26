@@ -1,0 +1,158 @@
+{
+  "modelSource": "builtin",
+  "shape": "human",
+  "objFile": "human_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 3,
+    "attentionCheck": {
+      "afterObject": 5,
+      "typed": "test",
+      "passed": true,
+      "msTaken": 9158
+    }
+  },
+  "totalClicks": 10,
+  "totalHits": 4,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "front",
+      "x": 143,
+      "y": 59,
+      "timestamp": 1798316805440,
+      "msSinceShown": 1147,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "front",
+      "x": 279,
+      "y": 78,
+      "timestamp": 1798316806342,
+      "msSinceShown": 2049,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "front",
+      "x": 281,
+      "y": 80,
+      "timestamp": 1798316806773,
+      "msSinceShown": 2480,
+      "hit3d": null
+    },
+    {
+      "order": 4,
+      "view": "front",
+      "x": 311,
+      "y": 153,
+      "timestamp": 1798316807495,
+      "msSinceShown": 3202,
+      "hit3d": null
+    },
+    {
+      "order": 5,
+      "view": "front",
+      "x": 233,
+      "y": 38,
+      "timestamp": 1798316808226,
+      "msSinceShown": 3933,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 298,
+        "point3d": {
+          "x": -0.0562,
+          "y": 1.0853,
+          "z": 0.1042
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "front",
+      "x": 235,
+      "y": 93,
+      "timestamp": 1798316808953,
+      "msSinceShown": 4660,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 172,
+        "point3d": {
+          "x": -0.0353,
+          "y": 0.6671,
+          "z": 0.0896
+        }
+      }
+    },
+    {
+      "order": 7,
+      "view": "front",
+      "x": 172,
+      "y": 185,
+      "timestamp": 1798316809686,
+      "msSinceShown": 5393,
+      "hit3d": {
+        "meshName": "l_palm",
+        "faceIndex": 190,
+        "point3d": {
+          "x": -0.529,
+          "y": -0.0429,
+          "z": 0.0523
+        }
+      }
+    },
+    {
+      "order": 8,
+      "view": "front",
+      "x": 260,
+      "y": 180,
+      "timestamp": 1798316810443,
+      "msSinceShown": 6150,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 948,
+        "point3d": {
+          "x": 0.1521,
+          "y": 0,
+          "z": 0.1502
+        }
+      }
+    },
+    {
+      "order": 9,
+      "view": "front",
+      "x": 186,
+      "y": 256,
+      "timestamp": 1798316811844,
+      "msSinceShown": 7551,
+      "hit3d": null
+    },
+    {
+      "order": 10,
+      "view": "front",
+      "x": 273,
+      "y": 262,
+      "timestamp": 1798316812804,
+      "msSinceShown": 8511,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-26T20:27:22.545Z",
+  "study": "v2",
+  "task": "rating",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "bco93cuzmy4v9ppf",
+  "objectIndex": 7,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 38252,
+  "firstClickMs": 1147
+}
