@@ -43,11 +43,13 @@ var ZOOM_MULTIPLIER = 1.35;     // camera distance = object size x this
 // ── page options from the link ─────────────────────────────────────────
 var PARAMS = new URLSearchParams(location.search);
 var TEST_MODE = PARAMS.get('test') === '1';     // ?test=1 : nothing is saved (for checking the pages)
-// views changed for ONE shape only. Prof. Lau's lamp: a perfectly left view shows only flat rectangles,
-// so for this lamp the left camera is 60 degrees round to the left and 15 degrees up. All other shapes keep the normal left view.
-var VIEW_OVERRIDES = {
-  fancy_lamp: { left: [-Math.sin(60*Math.PI/180)*Math.cos(15*Math.PI/180), Math.sin(15*Math.PI/180), Math.cos(60*Math.PI/180)*Math.cos(15*Math.PI/180)] }
-};
+// Angled left view: 60 degrees round to the left and 15 degrees up (a perfectly left view can show only flat rectangles).
+// Chosen per object by comparing both left views (Prof. Lau, Dec 25): the angled view shows the overall shape better for
+// these objects. Only the diamond keeps the original left view (its side shows the cut best). Bottle: angled view looks like a
+// water/coke bottle, as intended (the original left view looked like a gas can).
+var ANGLED_LEFT = [-Math.sin(60*Math.PI/180)*Math.cos(15*Math.PI/180), Math.sin(15*Math.PI/180), Math.cos(60*Math.PI/180)*Math.cos(15*Math.PI/180)];
+var VIEW_OVERRIDES = {};
+['human','mug','chair','bottle','antler_head','abstract','hand_chair','fancy_lamp','earring'].forEach(function(k){ VIEW_OVERRIDES[k] = { left: ANGLED_LEFT }; });
 function viewDir(v, shape){ var o = VIEW_OVERRIDES[shape]; return (o && o[v]) || VIEW_DEFS[v].dir; }
 var VIEWS = (PARAMS.get('views') || DEFAULT_VIEWS.join(',')).split(',').filter(function(v){ return VIEW_DEFS[v]; });
 if(!VIEWS.length) VIEWS = DEFAULT_VIEWS.slice();
