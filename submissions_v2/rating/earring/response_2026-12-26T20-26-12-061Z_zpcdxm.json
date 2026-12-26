@@ -1,0 +1,223 @@
+{
+  "modelSource": "builtin",
+  "shape": "earring",
+  "objFile": "earring_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 4,
+    "attentionCheck": null
+  },
+  "totalClicks": 16,
+  "totalHits": 6,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 266,
+      "y": 111,
+      "timestamp": 1798316745408,
+      "msSinceShown": 9371,
+      "hit3d": {
+        "meshName": "hook",
+        "faceIndex": 588,
+        "point3d": {
+          "x": 0.2026,
+          "y": 0.3157,
+          "z": 0.0347
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 182,
+      "y": 126,
+      "timestamp": 1798316745992,
+      "msSinceShown": 9955,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 230,
+      "y": 48,
+      "timestamp": 1798316746660,
+      "msSinceShown": 10623,
+      "hit3d": null
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 280,
+      "y": 74,
+      "timestamp": 1798316747724,
+      "msSinceShown": 11687,
+      "hit3d": null
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 237,
+      "y": 109,
+      "timestamp": 1798316748463,
+      "msSinceShown": 12426,
+      "hit3d": {
+        "meshName": "bead",
+        "faceIndex": 262,
+        "point3d": {
+          "x": -0.1174,
+          "y": 0.3519,
+          "z": 0.0541
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 237,
+      "y": 185,
+      "timestamp": 1798316749718,
+      "msSinceShown": 13681,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 84,
+        "point3d": {
+          "x": -0.0875,
+          "y": -0.0011,
+          "z": 0.0359
+        }
+      }
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 237,
+      "y": 260,
+      "timestamp": 1798316751756,
+      "msSinceShown": 15719,
+      "hit3d": {
+        "meshName": "frame",
+        "faceIndex": 216,
+        "point3d": {
+          "x": -0.1161,
+          "y": -0.36,
+          "z": 0.0519
+        }
+      }
+    },
+    {
+      "order": 8,
+      "view": "left",
+      "x": 226,
+      "y": 334,
+      "timestamp": 1798316753498,
+      "msSinceShown": 17461,
+      "hit3d": null
+    },
+    {
+      "order": 9,
+      "view": "front",
+      "x": 112,
+      "y": 140,
+      "timestamp": 1798316755706,
+      "msSinceShown": 19669,
+      "hit3d": null
+    },
+    {
+      "order": 10,
+      "view": "front",
+      "x": 183,
+      "y": 139,
+      "timestamp": 1798316756424,
+      "msSinceShown": 20387,
+      "hit3d": null
+    },
+    {
+      "order": 11,
+      "view": "front",
+      "x": 252,
+      "y": 144,
+      "timestamp": 1798316757053,
+      "msSinceShown": 21016,
+      "hit3d": null
+    },
+    {
+      "order": 12,
+      "view": "front",
+      "x": 253,
+      "y": 78,
+      "timestamp": 1798316758635,
+      "msSinceShown": 22598,
+      "hit3d": null
+    },
+    {
+      "order": 13,
+      "view": "front",
+      "x": 253,
+      "y": 78,
+      "timestamp": 1798316759254,
+      "msSinceShown": 23217,
+      "hit3d": null
+    },
+    {
+      "order": 14,
+      "view": "front",
+      "x": 296,
+      "y": 80,
+      "timestamp": 1798316760041,
+      "msSinceShown": 24004,
+      "hit3d": {
+        "meshName": "hook",
+        "faceIndex": 463,
+        "point3d": {
+          "x": 0.2645,
+          "y": 0.4748,
+          "z": 0.0447
+        }
+      }
+    },
+    {
+      "order": 15,
+      "view": "front",
+      "x": 222,
+      "y": 216,
+      "timestamp": 1798316765217,
+      "msSinceShown": 29180,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 128,
+        "point3d": {
+          "x": -0.0849,
+          "y": -0.1656,
+          "z": 0.0825
+        }
+      }
+    },
+    {
+      "order": 16,
+      "view": "front",
+      "x": 218,
+      "y": 276,
+      "timestamp": 1798316766800,
+      "msSinceShown": 30763,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-26T20:26:11.835Z",
+  "study": "v2",
+  "task": "rating",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "bco93cuzmy4v9ppf",
+  "objectIndex": 5,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 35798,
+  "firstClickMs": 9371
+}
