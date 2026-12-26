@@ -1,0 +1,221 @@
+{
+  "modelSource": "builtin",
+  "shape": "bottle",
+  "objFile": "bottle_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "rating",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": 3,
+    "attentionCheck": null
+  },
+  "totalClicks": 14,
+  "totalHits": 8,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "front",
+      "x": 86,
+      "y": 92,
+      "timestamp": 1798316688936,
+      "msSinceShown": 1692,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "front",
+      "x": 90,
+      "y": 164,
+      "timestamp": 1798316689575,
+      "msSinceShown": 2331,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "front",
+      "x": 172,
+      "y": 185,
+      "timestamp": 1798316690407,
+      "msSinceShown": 3163,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 54,
+        "point3d": {
+          "x": -0.1917,
+          "y": -0.0155,
+          "z": 0.1369
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "front",
+      "x": 238,
+      "y": 187,
+      "timestamp": 1798316690876,
+      "msSinceShown": 3632,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 63,
+        "point3d": {
+          "x": -0.0047,
+          "y": -0.0177,
+          "z": 0.2356
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "front",
+      "x": 259,
+      "y": 183,
+      "timestamp": 1798316691362,
+      "msSinceShown": 4118,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 2,
+        "point3d": {
+          "x": 0.0485,
+          "y": -0.0071,
+          "z": 0.2312
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "front",
+      "x": 321,
+      "y": 180,
+      "timestamp": 1798316691890,
+      "msSinceShown": 4646,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "front",
+      "x": 289,
+      "y": 131,
+      "timestamp": 1798316692400,
+      "msSinceShown": 5156,
+      "hit3d": {
+        "meshName": "shoulder",
+        "faceIndex": 9,
+        "point3d": {
+          "x": 0.1437,
+          "y": 0.145,
+          "z": 0.0968
+        }
+      }
+    },
+    {
+      "order": 8,
+      "view": "front",
+      "x": 268,
+      "y": 128,
+      "timestamp": 1798316692927,
+      "msSinceShown": 5683,
+      "hit3d": {
+        "meshName": "shoulder",
+        "faceIndex": 5,
+        "point3d": {
+          "x": 0.0792,
+          "y": 0.1456,
+          "z": 0.1525
+        }
+      }
+    },
+    {
+      "order": 9,
+      "view": "front",
+      "x": 200,
+      "y": 98,
+      "timestamp": 1798316693734,
+      "msSinceShown": 6490,
+      "hit3d": null
+    },
+    {
+      "order": 10,
+      "view": "front",
+      "x": 161,
+      "y": 150,
+      "timestamp": 1798316694707,
+      "msSinceShown": 7463,
+      "hit3d": null
+    },
+    {
+      "order": 11,
+      "view": "front",
+      "x": 241,
+      "y": 121,
+      "timestamp": 1798316695578,
+      "msSinceShown": 8334,
+      "hit3d": {
+        "meshName": "shoulder",
+        "faceIndex": 0,
+        "point3d": {
+          "x": 0.0026,
+          "y": 0.1658,
+          "z": 0.1454
+        }
+      }
+    },
+    {
+      "order": 12,
+      "view": "front",
+      "x": 263,
+      "y": 63,
+      "timestamp": 1798316696380,
+      "msSinceShown": 9136,
+      "hit3d": {
+        "meshName": "neck",
+        "faceIndex": 8,
+        "point3d": {
+          "x": 0.0707,
+          "y": 0.3606,
+          "z": 0.0365
+        }
+      }
+    },
+    {
+      "order": 13,
+      "view": "front",
+      "x": 218,
+      "y": 29,
+      "timestamp": 1798316697399,
+      "msSinceShown": 10155,
+      "hit3d": null
+    },
+    {
+      "order": 14,
+      "view": "front",
+      "x": 229,
+      "y": 316,
+      "timestamp": 1798316698652,
+      "msSinceShown": 11408,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 63,
+        "point3d": {
+          "x": -0.0299,
+          "y": -0.3549,
+          "z": 0.2214
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-26T20:25:06.814Z",
+  "study": "v2",
+  "task": "rating",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "bco93cuzmy4v9ppf",
+  "objectIndex": 3,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 19570,
+  "firstClickMs": 1692
+}
