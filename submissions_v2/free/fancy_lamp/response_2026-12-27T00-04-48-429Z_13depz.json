@@ -1,0 +1,314 @@
+{
+  "modelSource": "obj",
+  "shape": "fancy_lamp",
+  "objFile": "fancy_lamp_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "free",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": null,
+    "attentionCheck": null
+  },
+  "totalClicks": 19,
+  "totalHits": 14,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "front",
+      "x": 238,
+      "y": 101,
+      "timestamp": 1798329842792,
+      "msSinceShown": 3053,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8709,
+        "point3d": {
+          "x": -0.0135,
+          "y": 0.4651,
+          "z": 0.319
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "front",
+      "x": 234,
+      "y": 198,
+      "timestamp": 1798329843744,
+      "msSinceShown": 4005,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "front",
+      "x": 234,
+      "y": 274,
+      "timestamp": 1798329844814,
+      "msSinceShown": 5075,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 5392,
+        "point3d": {
+          "x": -0.0402,
+          "y": -0.6292,
+          "z": 0.0142
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 218,
+      "y": 285,
+      "timestamp": 1798329846192,
+      "msSinceShown": 6453,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 5202,
+        "point3d": {
+          "x": -0.2954,
+          "y": -0.6394,
+          "z": 0.0065
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 244,
+      "y": 196,
+      "timestamp": 1798329846938,
+      "msSinceShown": 7199,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 6806,
+        "point3d": {
+          "x": 0.0591,
+          "y": -0.1286,
+          "z": -0.0005
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 246,
+      "y": 88,
+      "timestamp": 1798329847724,
+      "msSinceShown": 7985,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8712,
+        "point3d": {
+          "x": -0.4144,
+          "y": 0.6151,
+          "z": 0.2747
+        }
+      }
+    },
+    {
+      "order": 7,
+      "view": "top",
+      "x": 194,
+      "y": 92,
+      "timestamp": 1798329850583,
+      "msSinceShown": 10844,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8710,
+        "point3d": {
+          "x": -0.0467,
+          "y": 0.7369,
+          "z": 0.2885
+        }
+      }
+    },
+    {
+      "order": 8,
+      "view": "top",
+      "x": 231,
+      "y": 166,
+      "timestamp": 1798329851384,
+      "msSinceShown": 11645,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8709,
+        "point3d": {
+          "x": 0.2578,
+          "y": 0.4373,
+          "z": 0.3222
+        }
+      }
+    },
+    {
+      "order": 9,
+      "view": "top",
+      "x": 259,
+      "y": 246,
+      "timestamp": 1798329852228,
+      "msSinceShown": 12489,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8474,
+        "point3d": {
+          "x": 0.2073,
+          "y": -0.4961,
+          "z": 0.0115
+        }
+      }
+    },
+    {
+      "order": 10,
+      "view": "top",
+      "x": 140,
+      "y": 200,
+      "timestamp": 1798329856241,
+      "msSinceShown": 16502,
+      "hit3d": null
+    },
+    {
+      "order": 11,
+      "view": "top",
+      "x": 278,
+      "y": 81,
+      "timestamp": 1798329857795,
+      "msSinceShown": 18056,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8678,
+        "point3d": {
+          "x": 0.0273,
+          "y": 0.6262,
+          "z": -0.2957
+        }
+      }
+    },
+    {
+      "order": 12,
+      "view": "top",
+      "x": 317,
+      "y": 151,
+      "timestamp": 1798329859792,
+      "msSinceShown": 20053,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8716,
+        "point3d": {
+          "x": 0.4444,
+          "y": 0.3728,
+          "z": -0.1774
+        }
+      }
+    },
+    {
+      "order": 13,
+      "view": "front",
+      "x": 176,
+      "y": 140,
+      "timestamp": 1798329864304,
+      "msSinceShown": 24565,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8680,
+        "point3d": {
+          "x": -0.4499,
+          "y": 0.2814,
+          "z": -0.1319
+        }
+      }
+    },
+    {
+      "order": 14,
+      "view": "left",
+      "x": 181,
+      "y": 107,
+      "timestamp": 1798329868127,
+      "msSinceShown": 28388,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8713,
+        "point3d": {
+          "x": -0.4277,
+          "y": 0.5079,
+          "z": -0.1366
+        }
+      }
+    },
+    {
+      "order": 15,
+      "view": "left",
+      "x": 183,
+      "y": 172,
+      "timestamp": 1798329869889,
+      "msSinceShown": 30150,
+      "hit3d": null
+    },
+    {
+      "order": 16,
+      "view": "left",
+      "x": 270,
+      "y": 148,
+      "timestamp": 1798329873692,
+      "msSinceShown": 33953,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8709,
+        "point3d": {
+          "x": -0.2503,
+          "y": 0.2899,
+          "z": 0.3387
+        }
+      }
+    },
+    {
+      "order": 17,
+      "view": "left",
+      "x": 224,
+      "y": 36,
+      "timestamp": 1798329875005,
+      "msSinceShown": 35266,
+      "hit3d": null
+    },
+    {
+      "order": 18,
+      "view": "left",
+      "x": 283,
+      "y": 298,
+      "timestamp": 1798329877161,
+      "msSinceShown": 37422,
+      "hit3d": null
+    },
+    {
+      "order": 19,
+      "view": "left",
+      "x": 255,
+      "y": 235,
+      "timestamp": 1798329877870,
+      "msSinceShown": 38131,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 5593,
+        "point3d": {
+          "x": 0.2047,
+          "y": -0.4711,
+          "z": 0.0142
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-27T00:04:48.361Z",
+  "study": "v2",
+  "task": "free",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "omcothp6my534rp9",
+  "objectIndex": 2,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 48622,
+  "firstClickMs": 3053
+}
