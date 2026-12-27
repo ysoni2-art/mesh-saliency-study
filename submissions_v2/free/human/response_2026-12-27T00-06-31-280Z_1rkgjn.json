@@ -1,0 +1,180 @@
+{
+  "modelSource": "builtin",
+  "shape": "human",
+  "objFile": "human_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "free",
+    "objectGuess": null,
+    "description": null,
+    "aestheticRating": null,
+    "attentionCheck": null
+  },
+  "totalClicks": 13,
+  "totalHits": 4,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "front",
+      "x": 232,
+      "y": 99,
+      "timestamp": 1798329981685,
+      "msSinceShown": 1700,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 300,
+        "point3d": {
+          "x": -0.0602,
+          "y": 0.6173,
+          "z": 0.1173
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "front",
+      "x": 236,
+      "y": 174,
+      "timestamp": 1798329982292,
+      "msSinceShown": 2307,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 879,
+        "point3d": {
+          "x": -0.031,
+          "y": 0.0474,
+          "z": 0.1847
+        }
+      }
+    },
+    {
+      "order": 3,
+      "view": "front",
+      "x": 230,
+      "y": 235,
+      "timestamp": 1798329982985,
+      "msSinceShown": 3000,
+      "hit3d": {
+        "meshName": "l_thigh",
+        "faceIndex": 35,
+        "point3d": {
+          "x": -0.0757,
+          "y": -0.4281,
+          "z": 0.0659
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "front",
+      "x": 308,
+      "y": 136,
+      "timestamp": 1798329983839,
+      "msSinceShown": 3854,
+      "hit3d": null
+    },
+    {
+      "order": 5,
+      "view": "front",
+      "x": 167,
+      "y": 131,
+      "timestamp": 1798329984409,
+      "msSinceShown": 4424,
+      "hit3d": null
+    },
+    {
+      "order": 6,
+      "view": "front",
+      "x": 329,
+      "y": 192,
+      "timestamp": 1798329985034,
+      "msSinceShown": 5049,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "front",
+      "x": 139,
+      "y": 200,
+      "timestamp": 1798329985676,
+      "msSinceShown": 5691,
+      "hit3d": null
+    },
+    {
+      "order": 8,
+      "view": "front",
+      "x": 323,
+      "y": 254,
+      "timestamp": 1798329986371,
+      "msSinceShown": 6386,
+      "hit3d": null
+    },
+    {
+      "order": 9,
+      "view": "front",
+      "x": 158,
+      "y": 285,
+      "timestamp": 1798329987007,
+      "msSinceShown": 7022,
+      "hit3d": null
+    },
+    {
+      "order": 10,
+      "view": "front",
+      "x": 241,
+      "y": 315,
+      "timestamp": 1798329987633,
+      "msSinceShown": 7648,
+      "hit3d": null
+    },
+    {
+      "order": 11,
+      "view": "front",
+      "x": 256,
+      "y": 43,
+      "timestamp": 1798329988443,
+      "msSinceShown": 8458,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 378,
+        "point3d": {
+          "x": 0.1268,
+          "y": 1.0614,
+          "z": 0.0678
+        }
+      }
+    },
+    {
+      "order": 12,
+      "view": "front",
+      "x": 189,
+      "y": 53,
+      "timestamp": 1798329989072,
+      "msSinceShown": 9087,
+      "hit3d": null
+    },
+    {
+      "order": 13,
+      "view": "front",
+      "x": 320,
+      "y": 84,
+      "timestamp": 1798329989691,
+      "msSinceShown": 9706,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-27T00:06:31.186Z",
+  "study": "v2",
+  "task": "free",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "omcothp6my534rp9",
+  "objectIndex": 5,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 11201,
+  "firstClickMs": 1700
+}
