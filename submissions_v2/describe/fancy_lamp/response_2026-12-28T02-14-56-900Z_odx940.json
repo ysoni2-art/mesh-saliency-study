@@ -1,0 +1,150 @@
+{
+  "modelSource": "obj",
+  "shape": "fancy_lamp",
+  "objFile": "fancy_lamp_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "A lamp, whose base is made up of a material with holes in it.",
+    "aestheticRating": null,
+    "attentionCheck": {
+      "afterObject": 5,
+      "typed": "test",
+      "passed": true,
+      "msTaken": 4292
+    }
+  },
+  "totalClicks": 10,
+  "totalHits": 3,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 139,
+      "y": 100,
+      "timestamp": 1798424071081,
+      "msSinceShown": 639,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 135,
+      "y": 327,
+      "timestamp": 1798424071947,
+      "msSinceShown": 1505,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 218,
+      "y": 41,
+      "timestamp": 1798424072546,
+      "msSinceShown": 2104,
+      "hit3d": null
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 323,
+      "y": 76,
+      "timestamp": 1798424073536,
+      "msSinceShown": 3094,
+      "hit3d": null
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 283,
+      "y": 187,
+      "timestamp": 1798424074145,
+      "msSinceShown": 3703,
+      "hit3d": null
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 228,
+      "y": 221,
+      "timestamp": 1798424075086,
+      "msSinceShown": 4644,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 6436,
+        "point3d": {
+          "x": -0.1786,
+          "y": -0.2327,
+          "z": 0.0142
+        }
+      }
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 234,
+      "y": 113,
+      "timestamp": 1798424075751,
+      "msSinceShown": 5309,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8712,
+        "point3d": {
+          "x": -0.4299,
+          "y": 0.4898,
+          "z": 0.2098
+        }
+      }
+    },
+    {
+      "order": 8,
+      "view": "left",
+      "x": 261,
+      "y": 295,
+      "timestamp": 1798424076522,
+      "msSinceShown": 6080,
+      "hit3d": null
+    },
+    {
+      "order": 9,
+      "view": "left",
+      "x": 268,
+      "y": 275,
+      "timestamp": 1798424077286,
+      "msSinceShown": 6844,
+      "hit3d": null
+    },
+    {
+      "order": 10,
+      "view": "left",
+      "x": 221,
+      "y": 300,
+      "timestamp": 1798424077739,
+      "msSinceShown": 7297,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8876,
+        "point3d": {
+          "x": -0.315,
+          "y": -0.7213,
+          "z": 0.0418
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-28T02:14:56.623Z",
+  "study": "v2",
+  "task": "describe",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "j0cotbn4my6n2u1i",
+  "objectIndex": 10,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 26181,
+  "firstClickMs": 639
+}
