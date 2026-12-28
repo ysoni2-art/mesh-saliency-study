@@ -1,0 +1,174 @@
+{
+  "modelSource": "builtin",
+  "shape": "chair",
+  "objFile": "chair_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "A chair.",
+    "aestheticRating": null,
+    "attentionCheck": {
+      "afterObject": 5,
+      "typed": "test",
+      "passed": true,
+      "msTaken": 4292
+    }
+  },
+  "totalClicks": 10,
+  "totalHits": 6,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 205,
+      "y": 67,
+      "timestamp": 1798424012835,
+      "msSinceShown": 849,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 8,
+        "point3d": {
+          "x": 0.1078,
+          "y": 0.5272,
+          "z": -0.2675
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 159,
+      "y": 154,
+      "timestamp": 1798424013941,
+      "msSinceShown": 1955,
+      "hit3d": {
+        "meshName": "armrest_r",
+        "faceIndex": 2,
+        "point3d": {
+          "x": -0.41,
+          "y": 0.1848,
+          "z": -0.1339
+        }
+      }
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 256,
+      "y": 338,
+      "timestamp": 1798424014823,
+      "msSinceShown": 2837,
+      "hit3d": {
+        "meshName": "leg_fr",
+        "faceIndex": 17,
+        "point3d": {
+          "x": -0.3162,
+          "y": -0.5804,
+          "z": 0.2582
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 257,
+      "y": 181,
+      "timestamp": 1798424015624,
+      "msSinceShown": 3638,
+      "hit3d": {
+        "meshName": "cushion",
+        "faceIndex": 5,
+        "point3d": {
+          "x": -0.0471,
+          "y": 0.02,
+          "z": 0.1165
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 338,
+      "y": 205,
+      "timestamp": 1798424016459,
+      "msSinceShown": 4473,
+      "hit3d": null
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 275,
+      "y": 126,
+      "timestamp": 1798424017324,
+      "msSinceShown": 5338,
+      "hit3d": {
+        "meshName": "armrest_l",
+        "faceIndex": 4,
+        "point3d": {
+          "x": 0.3599,
+          "y": 0.22,
+          "z": 0.0111
+        }
+      }
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 317,
+      "y": 162,
+      "timestamp": 1798424018267,
+      "msSinceShown": 6281,
+      "hit3d": null
+    },
+    {
+      "order": 8,
+      "view": "left",
+      "x": 201,
+      "y": 253,
+      "timestamp": 1798424018781,
+      "msSinceShown": 6795,
+      "hit3d": null
+    },
+    {
+      "order": 9,
+      "view": "left",
+      "x": 159,
+      "y": 326,
+      "timestamp": 1798424019896,
+      "msSinceShown": 7910,
+      "hit3d": null
+    },
+    {
+      "order": 10,
+      "view": "left",
+      "x": 137,
+      "y": 48,
+      "timestamp": 1798424020674,
+      "msSinceShown": 8688,
+      "hit3d": {
+        "meshName": "backrest",
+        "faceIndex": 3,
+        "point3d": {
+          "x": -0.35,
+          "y": 0.5925,
+          "z": -0.2733
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-28T02:13:46.748Z",
+  "study": "v2",
+  "task": "describe",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "j0cotbn4my6n2u1i",
+  "objectIndex": 8,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 14762,
+  "firstClickMs": 849
+}
