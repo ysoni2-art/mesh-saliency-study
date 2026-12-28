@@ -1,0 +1,183 @@
+{
+  "modelSource": "obj",
+  "shape": "antler_head",
+  "objFile": "antler_head_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "A reindeer-human hybrid.  A person's face with antlers on their head and reindeer ears.",
+    "aestheticRating": null,
+    "attentionCheck": {
+      "afterObject": 5,
+      "typed": "test",
+      "passed": true,
+      "msTaken": 4292
+    }
+  },
+  "totalClicks": 11,
+  "totalHits": 6,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 175,
+      "y": 114,
+      "timestamp": 1798423944478,
+      "msSinceShown": 2131,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 239,
+      "y": 133,
+      "timestamp": 1798423945587,
+      "msSinceShown": 3240,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 23114,
+        "point3d": {
+          "x": -0.2939,
+          "y": 0.3101,
+          "z": 0.1649
+        }
+      }
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 170,
+      "y": 197,
+      "timestamp": 1798423946412,
+      "msSinceShown": 4065,
+      "hit3d": null
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 283,
+      "y": 168,
+      "timestamp": 1798423947768,
+      "msSinceShown": 5421,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 24910,
+        "point3d": {
+          "x": -0.1435,
+          "y": 0.1376,
+          "z": 0.321
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 268,
+      "y": 280,
+      "timestamp": 1798423949148,
+      "msSinceShown": 6801,
+      "hit3d": null
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 313,
+      "y": 220,
+      "timestamp": 1798423950170,
+      "msSinceShown": 7823,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 245,
+      "y": 209,
+      "timestamp": 1798423951425,
+      "msSinceShown": 9078,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 31720,
+        "point3d": {
+          "x": -0.2684,
+          "y": -0.0578,
+          "z": 0.1805
+        }
+      }
+    },
+    {
+      "order": 8,
+      "view": "left",
+      "x": 187,
+      "y": 300,
+      "timestamp": 1798423952072,
+      "msSinceShown": 9725,
+      "hit3d": null
+    },
+    {
+      "order": 9,
+      "view": "left",
+      "x": 305,
+      "y": 117,
+      "timestamp": 1798423953071,
+      "msSinceShown": 10724,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 7921,
+        "point3d": {
+          "x": 0.0579,
+          "y": 0.363,
+          "z": 0.3455
+        }
+      }
+    },
+    {
+      "order": 10,
+      "view": "left",
+      "x": 304,
+      "y": 44,
+      "timestamp": 1798423954246,
+      "msSinceShown": 11899,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 15544,
+        "point3d": {
+          "x": 0.2322,
+          "y": 0.7257,
+          "z": 0.2551
+        }
+      }
+    },
+    {
+      "order": 11,
+      "view": "left",
+      "x": 232,
+      "y": 71,
+      "timestamp": 1798423955339,
+      "msSinceShown": 12992,
+      "hit3d": {
+        "meshName": "antler_head",
+        "faceIndex": 35616,
+        "point3d": {
+          "x": -0.4293,
+          "y": 0.5789,
+          "z": 0.2118
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-28T02:12:58.197Z",
+  "study": "v2",
+  "task": "describe",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "j0cotbn4my6n2u1i",
+  "objectIndex": 6,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 35850,
+  "firstClickMs": 2131
+}
