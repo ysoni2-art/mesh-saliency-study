@@ -1,0 +1,139 @@
+{
+  "modelSource": "builtin",
+  "shape": "bottle",
+  "objFile": "bottle_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "A bottle. Similar to a bottle for a hard alcohol.",
+    "aestheticRating": null,
+    "attentionCheck": {
+      "afterObject": 5,
+      "typed": "test",
+      "passed": true,
+      "msTaken": 4292
+    }
+  },
+  "totalClicks": 7,
+  "totalHits": 5,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 183,
+      "y": 164,
+      "timestamp": 1798423981871,
+      "msSinceShown": 1015,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 46,
+        "point3d": {
+          "x": -0.2361,
+          "y": 0.0948,
+          "z": -0.0393
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 262,
+      "y": 82,
+      "timestamp": 1798423982735,
+      "msSinceShown": 1879,
+      "hit3d": {
+        "meshName": "neck",
+        "faceIndex": 47,
+        "point3d": {
+          "x": -0.0081,
+          "y": 0.3017,
+          "z": 0.0789
+        }
+      }
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 242,
+      "y": 29,
+      "timestamp": 1798423983708,
+      "msSinceShown": 2852,
+      "hit3d": {
+        "meshName": "cap",
+        "faceIndex": 40,
+        "point3d": {
+          "x": -0.0749,
+          "y": 0.4407,
+          "z": 0.0489
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 290,
+      "y": 291,
+      "timestamp": 1798423984598,
+      "msSinceShown": 3742,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 60,
+        "point3d": {
+          "x": -0.074,
+          "y": -0.2946,
+          "z": 0.213
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 217,
+      "y": 337,
+      "timestamp": 1798423985946,
+      "msSinceShown": 5090,
+      "hit3d": {
+        "meshName": "bottle_body",
+        "faceIndex": 51,
+        "point3d": {
+          "x": -0.2165,
+          "y": -0.4195,
+          "z": 0.0474
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 320,
+      "y": 183,
+      "timestamp": 1798423986640,
+      "msSinceShown": 5784,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 203,
+      "y": 87,
+      "timestamp": 1798423988098,
+      "msSinceShown": 7242,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-28T02:13:29.388Z",
+  "study": "v2",
+  "task": "describe",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "j0cotbn4my6n2u1i",
+  "objectIndex": 7,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 28532,
+  "firstClickMs": 1015
+}
