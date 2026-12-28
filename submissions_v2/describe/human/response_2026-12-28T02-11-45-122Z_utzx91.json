@@ -1,0 +1,118 @@
+{
+  "modelSource": "builtin",
+  "shape": "human",
+  "objFile": "human_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "A person.",
+    "aestheticRating": null,
+    "attentionCheck": null
+  },
+  "totalClicks": 7,
+  "totalHits": 3,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 175,
+      "y": 115,
+      "timestamp": 1798423893454,
+      "msSinceShown": 1291,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 245,
+      "y": 125,
+      "timestamp": 1798423894522,
+      "msSinceShown": 2359,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 488,
+        "point3d": {
+          "x": -0.1733,
+          "y": 0.4615,
+          "z": 0.1375
+        }
+      }
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 234,
+      "y": 65,
+      "timestamp": 1798423895565,
+      "msSinceShown": 3402,
+      "hit3d": {
+        "meshName": "head",
+        "faceIndex": 802,
+        "point3d": {
+          "x": -0.1875,
+          "y": 0.8727,
+          "z": 0.0574
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 279,
+      "y": 236,
+      "timestamp": 1798423896587,
+      "msSinceShown": 4424,
+      "hit3d": null
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 216,
+      "y": 198,
+      "timestamp": 1798423897641,
+      "msSinceShown": 5478,
+      "hit3d": {
+        "meshName": "pelvis",
+        "faceIndex": 414,
+        "point3d": {
+          "x": -0.2266,
+          "y": -0.0995,
+          "z": -0.0827
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 207,
+      "y": 286,
+      "timestamp": 1798423898824,
+      "msSinceShown": 6661,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 295,
+      "y": 183,
+      "timestamp": 1798423900000,
+      "msSinceShown": 7837,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-28T02:11:44.874Z",
+  "study": "v2",
+  "task": "describe",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "j0cotbn4my6n2u1i",
+  "objectIndex": 4,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 12711,
+  "firstClickMs": 1291
+}
