@@ -1,0 +1,134 @@
+{
+  "modelSource": "builtin",
+  "shape": "diamond",
+  "objFile": "diamond_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "A diamond",
+    "aestheticRating": null,
+    "attentionCheck": null
+  },
+  "totalClicks": 7,
+  "totalHits": 5,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 221,
+      "y": 154,
+      "timestamp": 1798423878580,
+      "msSinceShown": 1537,
+      "hit3d": {
+        "meshName": "diamond",
+        "faceIndex": 111,
+        "point3d": {
+          "x": -0.4089,
+          "y": 0.0766,
+          "z": -0.0551
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 180,
+      "y": 89,
+      "timestamp": 1798423879867,
+      "msSinceShown": 2824,
+      "hit3d": {
+        "meshName": "diamond",
+        "faceIndex": 104,
+        "point3d": {
+          "x": -0.3425,
+          "y": 0.2816,
+          "z": -0.1863
+        }
+      }
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 312,
+      "y": 115,
+      "timestamp": 1798423881090,
+      "msSinceShown": 4047,
+      "hit3d": {
+        "meshName": "diamond",
+        "faceIndex": 137,
+        "point3d": {
+          "x": -0.2606,
+          "y": 0.2142,
+          "z": 0.2386
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 341,
+      "y": 245,
+      "timestamp": 1798423882011,
+      "msSinceShown": 4968,
+      "hit3d": null
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 344,
+      "y": 166,
+      "timestamp": 1798423882704,
+      "msSinceShown": 5661,
+      "hit3d": {
+        "meshName": "diamond",
+        "faceIndex": 133,
+        "point3d": {
+          "x": -0.4083,
+          "y": 0.0403,
+          "z": 0.3038
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 232,
+      "y": 250,
+      "timestamp": 1798423883601,
+      "msSinceShown": 6558,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 155,
+      "y": 128,
+      "timestamp": 1798423884356,
+      "msSinceShown": 7313,
+      "hit3d": {
+        "meshName": "diamond",
+        "faceIndex": 91,
+        "point3d": {
+          "x": -0.3059,
+          "y": 0.1671,
+          "z": -0.2712
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-28T02:11:29.511Z",
+  "study": "v2",
+  "task": "describe",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "j0cotbn4my6n2u1i",
+  "objectIndex": 3,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 12468,
+  "firstClickMs": 1537
+}
