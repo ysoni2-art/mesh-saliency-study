@@ -1,0 +1,136 @@
+{
+  "modelSource": "builtin",
+  "shape": "earring",
+  "objFile": "earring_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "describe",
+    "objectGuess": null,
+    "description": "A circle with some balls attached to it.  One end looks like a fishing hook.",
+    "aestheticRating": null,
+    "attentionCheck": null
+  },
+  "totalClicks": 9,
+  "totalHits": 3,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 146,
+      "y": 169,
+      "timestamp": 1798423842780,
+      "msSinceShown": 3006,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 339,
+      "y": 197,
+      "timestamp": 1798423844050,
+      "msSinceShown": 4276,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 235,
+      "y": 155,
+      "timestamp": 1798423844884,
+      "msSinceShown": 5110,
+      "hit3d": {
+        "meshName": "link",
+        "faceIndex": 13,
+        "point3d": {
+          "x": -0.0833,
+          "y": 0.1387,
+          "z": 0.0216
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 250,
+      "y": 236,
+      "timestamp": 1798423846085,
+      "msSinceShown": 6311,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 7,
+        "point3d": {
+          "x": -0.0401,
+          "y": -0.2624,
+          "z": 0.0795
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 243,
+      "y": 74,
+      "timestamp": 1798423847231,
+      "msSinceShown": 7457,
+      "hit3d": {
+        "meshName": "hook",
+        "faceIndex": 64,
+        "point3d": {
+          "x": -0.0511,
+          "y": 0.4944,
+          "z": 0.0456
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 291,
+      "y": 147,
+      "timestamp": 1798423848360,
+      "msSinceShown": 8586,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 254,
+      "y": 308,
+      "timestamp": 1798423849757,
+      "msSinceShown": 9983,
+      "hit3d": null
+    },
+    {
+      "order": 8,
+      "view": "left",
+      "x": 199,
+      "y": 212,
+      "timestamp": 1798423851145,
+      "msSinceShown": 11371,
+      "hit3d": null
+    },
+    {
+      "order": 9,
+      "view": "left",
+      "x": 279,
+      "y": 109,
+      "timestamp": 1798423853444,
+      "msSinceShown": 13670,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-28T02:11:14.379Z",
+  "study": "v2",
+  "task": "describe",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "j0cotbn4my6n2u1i",
+  "objectIndex": 2,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 34605,
+  "firstClickMs": 3006
+}
