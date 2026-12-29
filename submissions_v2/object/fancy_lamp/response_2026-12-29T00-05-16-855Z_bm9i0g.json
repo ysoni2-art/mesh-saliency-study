@@ -1,0 +1,163 @@
+{
+  "modelSource": "obj",
+  "shape": "fancy_lamp",
+  "objFile": "fancy_lamp_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "lamp",
+    "description": null,
+    "aestheticRating": null,
+    "attentionCheck": null
+  },
+  "totalClicks": 12,
+  "totalHits": 3,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "left",
+      "x": 175,
+      "y": 118,
+      "timestamp": 1798502695071,
+      "msSinceShown": 7623,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8713,
+        "point3d": {
+          "x": -0.4359,
+          "y": 0.4419,
+          "z": -0.1793
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 287,
+      "y": 209,
+      "timestamp": 1798502696515,
+      "msSinceShown": 9067,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 188,
+      "y": 201,
+      "timestamp": 1798502699538,
+      "msSinceShown": 12090,
+      "hit3d": null
+    },
+    {
+      "order": 4,
+      "view": "left",
+      "x": 289,
+      "y": 98,
+      "timestamp": 1798502701530,
+      "msSinceShown": 14082,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 8709,
+        "point3d": {
+          "x": 0.0535,
+          "y": 0.5476,
+          "z": 0.3098
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "left",
+      "x": 221,
+      "y": 34,
+      "timestamp": 1798502702868,
+      "msSinceShown": 15420,
+      "hit3d": null
+    },
+    {
+      "order": 6,
+      "view": "left",
+      "x": 353,
+      "y": 278,
+      "timestamp": 1798502704165,
+      "msSinceShown": 16717,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "left",
+      "x": 71,
+      "y": 295,
+      "timestamp": 1798502704814,
+      "msSinceShown": 17366,
+      "hit3d": null
+    },
+    {
+      "order": 8,
+      "view": "left",
+      "x": 412,
+      "y": 153,
+      "timestamp": 1798502705400,
+      "msSinceShown": 17952,
+      "hit3d": null
+    },
+    {
+      "order": 9,
+      "view": "left",
+      "x": 26,
+      "y": 150,
+      "timestamp": 1798502705985,
+      "msSinceShown": 18537,
+      "hit3d": null
+    },
+    {
+      "order": 10,
+      "view": "left",
+      "x": 99,
+      "y": 85,
+      "timestamp": 1798502706494,
+      "msSinceShown": 19046,
+      "hit3d": null
+    },
+    {
+      "order": 11,
+      "view": "left",
+      "x": 175,
+      "y": 175,
+      "timestamp": 1798502706980,
+      "msSinceShown": 19532,
+      "hit3d": null
+    },
+    {
+      "order": 12,
+      "view": "left",
+      "x": 228,
+      "y": 176,
+      "timestamp": 1798502707492,
+      "msSinceShown": 20044,
+      "hit3d": {
+        "meshName": "fancy_lamp",
+        "faceIndex": 6572,
+        "point3d": {
+          "x": -0.174,
+          "y": 0.069,
+          "z": 0.0142
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-29T00:05:16.469Z",
+  "study": "v2",
+  "task": "object",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "fzn1frgcmy7y2at9",
+  "objectIndex": 1,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 29021,
+  "firstClickMs": 7623
+}
