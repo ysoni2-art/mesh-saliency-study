@@ -1,0 +1,118 @@
+{
+  "modelSource": "builtin",
+  "shape": "earring",
+  "objFile": "earring_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "Earring",
+    "description": null,
+    "aestheticRating": null,
+    "attentionCheck": null
+  },
+  "totalClicks": 7,
+  "totalHits": 3,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "top",
+      "x": 234,
+      "y": 198,
+      "timestamp": 1798637835958,
+      "msSinceShown": 846,
+      "hit3d": {
+        "meshName": "drop_stone",
+        "faceIndex": 65,
+        "point3d": {
+          "x": 0.022,
+          "y": -0.0625,
+          "z": 0.0626
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "top",
+      "x": 200,
+      "y": 153,
+      "timestamp": 1798637837475,
+      "msSinceShown": 2363,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "top",
+      "x": 219,
+      "y": 110,
+      "timestamp": 1798637838974,
+      "msSinceShown": 3862,
+      "hit3d": {
+        "meshName": "bead",
+        "faceIndex": 111,
+        "point3d": {
+          "x": -0.052,
+          "y": 0.3931,
+          "z": 0.0721
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "top",
+      "x": 224,
+      "y": 273,
+      "timestamp": 1798637840438,
+      "msSinceShown": 5326,
+      "hit3d": null
+    },
+    {
+      "order": 5,
+      "view": "top",
+      "x": 233,
+      "y": 40,
+      "timestamp": 1798637841880,
+      "msSinceShown": 6768,
+      "hit3d": null
+    },
+    {
+      "order": 6,
+      "view": "top",
+      "x": 338,
+      "y": 115,
+      "timestamp": 1798637843270,
+      "msSinceShown": 8158,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "top",
+      "x": 275,
+      "y": 143,
+      "timestamp": 1798637844139,
+      "msSinceShown": 9027,
+      "hit3d": {
+        "meshName": "hook",
+        "faceIndex": 529,
+        "point3d": {
+          "x": 0.2378,
+          "y": 0.355,
+          "z": 0.0452
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-30T13:37:31.349Z",
+  "study": "v2",
+  "task": "object",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "sl8jnyfcmya6ftes",
+  "objectIndex": 5,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 16237,
+  "firstClickMs": 846
+}
