@@ -1,0 +1,83 @@
+{
+  "modelSource": "builtin",
+  "shape": "human",
+  "objFile": "human_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "Bibendum",
+    "description": null,
+    "aestheticRating": null,
+    "attentionCheck": null
+  },
+  "totalClicks": 4,
+  "totalHits": 2,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "top",
+      "x": 94,
+      "y": 96,
+      "timestamp": 1798637822358,
+      "msSinceShown": 3449,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "top",
+      "x": 145,
+      "y": 132,
+      "timestamp": 1798637823016,
+      "msSinceShown": 4107,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "top",
+      "x": 213,
+      "y": 172,
+      "timestamp": 1798637823740,
+      "msSinceShown": 4831,
+      "hit3d": {
+        "meshName": "torso",
+        "faceIndex": 813,
+        "point3d": {
+          "x": -0.1007,
+          "y": 0.1317,
+          "z": 0.1848
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "top",
+      "x": 216,
+      "y": 103,
+      "timestamp": 1798637825138,
+      "msSinceShown": 6229,
+      "hit3d": {
+        "meshName": "l_shoulder",
+        "faceIndex": 76,
+        "point3d": {
+          "x": -0.229,
+          "y": 0.6001,
+          "z": 0.0147
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-30T13:37:12.326Z",
+  "study": "v2",
+  "task": "object",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "sl8jnyfcmya6ftes",
+  "objectIndex": 4,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 13417,
+  "firstClickMs": 3449
+}
