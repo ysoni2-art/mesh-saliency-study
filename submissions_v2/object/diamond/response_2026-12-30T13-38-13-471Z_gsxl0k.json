@@ -1,0 +1,105 @@
+{
+  "modelSource": "builtin",
+  "shape": "diamond",
+  "objFile": "diamond_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "Diamond",
+    "description": null,
+    "aestheticRating": null,
+    "attentionCheck": {
+      "afterObject": 5,
+      "typed": "test",
+      "passed": true,
+      "msTaken": 3105
+    }
+  },
+  "totalClicks": 5,
+  "totalHits": 3,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "top",
+      "x": 382,
+      "y": 109,
+      "timestamp": 1798637871636,
+      "msSinceShown": 1303,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "top",
+      "x": 358,
+      "y": 168,
+      "timestamp": 1798637873091,
+      "msSinceShown": 2758,
+      "hit3d": {
+        "meshName": "diamond",
+        "faceIndex": 54,
+        "point3d": {
+          "x": 0.4208,
+          "y": 0.2391,
+          "z": -0.1035
+        }
+      }
+    },
+    {
+      "order": 3,
+      "view": "top",
+      "x": 296,
+      "y": 223,
+      "timestamp": 1798637874379,
+      "msSinceShown": 4046,
+      "hit3d": {
+        "meshName": "diamond",
+        "faceIndex": 35,
+        "point3d": {
+          "x": 0.3984,
+          "y": 0.1749,
+          "z": 0.1687
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "top",
+      "x": 209,
+      "y": 273,
+      "timestamp": 1798637875778,
+      "msSinceShown": 5445,
+      "hit3d": {
+        "meshName": "diamond",
+        "faceIndex": 14,
+        "point3d": {
+          "x": 0.2777,
+          "y": 0.0449,
+          "z": 0.4061
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "top",
+      "x": 80,
+      "y": 212,
+      "timestamp": 1798637877106,
+      "msSinceShown": 6773,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-30T13:38:04.285Z",
+  "study": "v2",
+  "task": "object",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "sl8jnyfcmya6ftes",
+  "objectIndex": 7,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 13952,
+  "firstClickMs": 1303
+}
