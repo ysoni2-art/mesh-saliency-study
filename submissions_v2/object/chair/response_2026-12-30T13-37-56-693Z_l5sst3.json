@@ -1,0 +1,71 @@
+{
+  "modelSource": "builtin",
+  "shape": "chair",
+  "objFile": "chair_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "Chair",
+    "description": null,
+    "aestheticRating": null,
+    "attentionCheck": {
+      "afterObject": 5,
+      "typed": "test",
+      "passed": true,
+      "msTaken": 3105
+    }
+  },
+  "totalClicks": 3,
+  "totalHits": 1,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "top",
+      "x": 208,
+      "y": 148,
+      "timestamp": 1798637858910,
+      "msSinceShown": 1826,
+      "hit3d": {
+        "meshName": "cushion",
+        "faceIndex": 4,
+        "point3d": {
+          "x": -0.2852,
+          "y": 0.02,
+          "z": -0.0468
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "top",
+      "x": 145,
+      "y": 176,
+      "timestamp": 1798637860012,
+      "msSinceShown": 2928,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "top",
+      "x": 161,
+      "y": 104,
+      "timestamp": 1798637862262,
+      "msSinceShown": 5178,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-30T13:37:47.574Z",
+  "study": "v2",
+  "task": "object",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "sl8jnyfcmya6ftes",
+  "objectIndex": 6,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 10490,
+  "firstClickMs": 1826
+}
