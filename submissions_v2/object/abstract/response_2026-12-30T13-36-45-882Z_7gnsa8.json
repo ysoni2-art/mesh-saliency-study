@@ -1,0 +1,665 @@
+{
+  "modelSource": "obj",
+  "shape": "abstract",
+  "objFile": "abstract_obj",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "Caltrops",
+    "description": null,
+    "aestheticRating": null,
+    "attentionCheck": null
+  },
+  "totalClicks": 42,
+  "totalHits": 32,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "top",
+      "x": 207,
+      "y": 135,
+      "timestamp": 1798637744870,
+      "msSinceShown": 3261,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 57956,
+        "point3d": {
+          "x": 0.3004,
+          "y": 0.656,
+          "z": 0.4627
+        }
+      }
+    },
+    {
+      "order": 2,
+      "view": "left",
+      "x": 278,
+      "y": 192,
+      "timestamp": 1798637750417,
+      "msSinceShown": 8808,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 22424,
+        "point3d": {
+          "x": -0.5788,
+          "y": 0.1537,
+          "z": 0.4914
+        }
+      }
+    },
+    {
+      "order": 3,
+      "view": "left",
+      "x": 295,
+      "y": 136,
+      "timestamp": 1798637751220,
+      "msSinceShown": 9611,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 16097,
+        "point3d": {
+          "x": -0.6261,
+          "y": 0.3709,
+          "z": 0.5711
+        }
+      }
+    },
+    {
+      "order": 4,
+      "view": "front",
+      "x": 325,
+      "y": 136,
+      "timestamp": 1798637752339,
+      "msSinceShown": 10730,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 60507,
+        "point3d": {
+          "x": 0.3405,
+          "y": 0.1757,
+          "z": 0.6174
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "front",
+      "x": 365,
+      "y": 109,
+      "timestamp": 1798637753357,
+      "msSinceShown": 11748,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 68958,
+        "point3d": {
+          "x": 0.4847,
+          "y": 0.2769,
+          "z": 0.6639
+        }
+      }
+    },
+    {
+      "order": 6,
+      "view": "front",
+      "x": 423,
+      "y": 106,
+      "timestamp": 1798637754292,
+      "msSinceShown": 12683,
+      "hit3d": null
+    },
+    {
+      "order": 7,
+      "view": "front",
+      "x": 405,
+      "y": 159,
+      "timestamp": 1798637755005,
+      "msSinceShown": 13396,
+      "hit3d": null
+    },
+    {
+      "order": 8,
+      "view": "front",
+      "x": 386,
+      "y": 249,
+      "timestamp": 1798637755683,
+      "msSinceShown": 14074,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 71250,
+        "point3d": {
+          "x": 0.5545,
+          "y": -0.2616,
+          "z": 0.6906
+        }
+      }
+    },
+    {
+      "order": 9,
+      "view": "front",
+      "x": 419,
+      "y": 302,
+      "timestamp": 1798637756862,
+      "msSinceShown": 15253,
+      "hit3d": null
+    },
+    {
+      "order": 10,
+      "view": "front",
+      "x": 83,
+      "y": 313,
+      "timestamp": 1798637757901,
+      "msSinceShown": 16292,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 20628,
+        "point3d": {
+          "x": -0.5903,
+          "y": -0.5024,
+          "z": 0.7053
+        }
+      }
+    },
+    {
+      "order": 11,
+      "view": "front",
+      "x": 82,
+      "y": 213,
+      "timestamp": 1798637758771,
+      "msSinceShown": 17162,
+      "hit3d": null
+    },
+    {
+      "order": 12,
+      "view": "front",
+      "x": 79,
+      "y": 92,
+      "timestamp": 1798637759518,
+      "msSinceShown": 17909,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 18651,
+        "point3d": {
+          "x": -0.6035,
+          "y": 0.3301,
+          "z": 0.7109
+        }
+      }
+    },
+    {
+      "order": 13,
+      "view": "front",
+      "x": 298,
+      "y": 45,
+      "timestamp": 1798637761339,
+      "msSinceShown": 19730,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 55716,
+        "point3d": {
+          "x": 0.2344,
+          "y": 0.5469,
+          "z": 0.5922
+        }
+      }
+    },
+    {
+      "order": 14,
+      "view": "top",
+      "x": 246,
+      "y": 85,
+      "timestamp": 1798637763541,
+      "msSinceShown": 21932,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 49478,
+        "point3d": {
+          "x": 0.0136,
+          "y": 0.5689,
+          "z": -0.0288
+        }
+      }
+    },
+    {
+      "order": 15,
+      "view": "top",
+      "x": 178,
+      "y": 60,
+      "timestamp": 1798637764134,
+      "msSinceShown": 22525,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 31858,
+        "point3d": {
+          "x": -0.4399,
+          "y": 0.5687,
+          "z": 0.0213
+        }
+      }
+    },
+    {
+      "order": 16,
+      "view": "top",
+      "x": 110,
+      "y": 107,
+      "timestamp": 1798637764812,
+      "msSinceShown": 23203,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 44105,
+        "point3d": {
+          "x": -0.1438,
+          "y": 0.6315,
+          "z": 0.5776
+        }
+      }
+    },
+    {
+      "order": 17,
+      "view": "top",
+      "x": 65,
+      "y": 113,
+      "timestamp": 1798637765314,
+      "msSinceShown": 23705,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 30476,
+        "point3d": {
+          "x": -0.4522,
+          "y": 0.5111,
+          "z": 0.6523
+        }
+      }
+    },
+    {
+      "order": 18,
+      "view": "top",
+      "x": 33,
+      "y": 128,
+      "timestamp": 1798637765938,
+      "msSinceShown": 24329,
+      "hit3d": null
+    },
+    {
+      "order": 19,
+      "view": "top",
+      "x": 22,
+      "y": 73,
+      "timestamp": 1798637766598,
+      "msSinceShown": 24989,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 16734,
+        "point3d": {
+          "x": -0.6199,
+          "y": 0.6665,
+          "z": 0.7179
+        }
+      }
+    },
+    {
+      "order": 20,
+      "view": "top",
+      "x": 82,
+      "y": 56,
+      "timestamp": 1798637767480,
+      "msSinceShown": 25871,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 11168,
+        "point3d": {
+          "x": -0.6631,
+          "y": 0.6432,
+          "z": 0.4255
+        }
+      }
+    },
+    {
+      "order": 21,
+      "view": "top",
+      "x": 448,
+      "y": 142,
+      "timestamp": 1798637768058,
+      "msSinceShown": 26449,
+      "hit3d": null
+    },
+    {
+      "order": 22,
+      "view": "top",
+      "x": 367,
+      "y": 183,
+      "timestamp": 1798637769118,
+      "msSinceShown": 27509,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 73607,
+        "point3d": {
+          "x": 0.5754,
+          "y": 0.1254,
+          "z": -0.3335
+        }
+      }
+    },
+    {
+      "order": 23,
+      "view": "top",
+      "x": 348,
+      "y": 258,
+      "timestamp": 1798637770102,
+      "msSinceShown": 28493,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 78991,
+        "point3d": {
+          "x": 0.6212,
+          "y": -0.3539,
+          "z": -0.2433
+        }
+      }
+    },
+    {
+      "order": 24,
+      "view": "top",
+      "x": 255,
+      "y": 224,
+      "timestamp": 1798637770798,
+      "msSinceShown": 29189,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 92702,
+        "point3d": {
+          "x": 0.7768,
+          "y": 0.7685,
+          "z": 0.7312
+        }
+      }
+    },
+    {
+      "order": 25,
+      "view": "top",
+      "x": 205,
+      "y": 312,
+      "timestamp": 1798637771714,
+      "msSinceShown": 30105,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 65670,
+        "point3d": {
+          "x": 0.4435,
+          "y": -0.0717,
+          "z": 0.6493
+        }
+      }
+    },
+    {
+      "order": 26,
+      "view": "top",
+      "x": 196,
+      "y": 352,
+      "timestamp": 1798637773065,
+      "msSinceShown": 31456,
+      "hit3d": null
+    },
+    {
+      "order": 27,
+      "view": "top",
+      "x": 267,
+      "y": 47,
+      "timestamp": 1798637774094,
+      "msSinceShown": 32485,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 44119,
+        "point3d": {
+          "x": -0.1485,
+          "y": 0.62,
+          "z": -0.3497
+        }
+      }
+    },
+    {
+      "order": 28,
+      "view": "left",
+      "x": 289,
+      "y": 161,
+      "timestamp": 1798637775368,
+      "msSinceShown": 33759,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 15915,
+        "point3d": {
+          "x": -0.6021,
+          "y": 0.2803,
+          "z": 0.5398
+        }
+      }
+    },
+    {
+      "order": 29,
+      "view": "left",
+      "x": 269,
+      "y": 67,
+      "timestamp": 1798637775800,
+      "msSinceShown": 34191,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 6647,
+        "point3d": {
+          "x": -0.7036,
+          "y": 0.5862,
+          "z": 0.5092
+        }
+      }
+    },
+    {
+      "order": 30,
+      "view": "left",
+      "x": 104,
+      "y": 59,
+      "timestamp": 1798637776290,
+      "msSinceShown": 34681,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 27840,
+        "point3d": {
+          "x": -0.5309,
+          "y": 0.6354,
+          "z": -0.4012
+        }
+      }
+    },
+    {
+      "order": 31,
+      "view": "left",
+      "x": 55,
+      "y": 65,
+      "timestamp": 1798637777164,
+      "msSinceShown": 35555,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 5296,
+        "point3d": {
+          "x": -0.713,
+          "y": 0.6085,
+          "z": -0.5004
+        }
+      }
+    },
+    {
+      "order": 32,
+      "view": "left",
+      "x": 67,
+      "y": 181,
+      "timestamp": 1798637777636,
+      "msSinceShown": 36027,
+      "hit3d": null
+    },
+    {
+      "order": 33,
+      "view": "left",
+      "x": 52,
+      "y": 231,
+      "timestamp": 1798637778409,
+      "msSinceShown": 36800,
+      "hit3d": null
+    },
+    {
+      "order": 34,
+      "view": "left",
+      "x": 58,
+      "y": 287,
+      "timestamp": 1798637778939,
+      "msSinceShown": 37330,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 7771,
+        "point3d": {
+          "x": -0.6845,
+          "y": -0.5402,
+          "z": -0.742
+        }
+      }
+    },
+    {
+      "order": 35,
+      "view": "left",
+      "x": 95,
+      "y": 317,
+      "timestamp": 1798637779673,
+      "msSinceShown": 38064,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 4752,
+        "point3d": {
+          "x": -0.7106,
+          "y": -0.6029,
+          "z": -0.427
+        }
+      }
+    },
+    {
+      "order": 36,
+      "view": "left",
+      "x": 188,
+      "y": 326,
+      "timestamp": 1798637780267,
+      "msSinceShown": 38658,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 10347,
+        "point3d": {
+          "x": -0.6629,
+          "y": -0.4821,
+          "z": 0.1241
+        }
+      }
+    },
+    {
+      "order": 37,
+      "view": "left",
+      "x": 311,
+      "y": 317,
+      "timestamp": 1798637780893,
+      "msSinceShown": 39284,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 18567,
+        "point3d": {
+          "x": -0.6055,
+          "y": -0.2947,
+          "z": 0.6485
+        }
+      }
+    },
+    {
+      "order": 38,
+      "view": "left",
+      "x": 423,
+      "y": 284,
+      "timestamp": 1798637781509,
+      "msSinceShown": 39900,
+      "hit3d": null
+    },
+    {
+      "order": 39,
+      "view": "left",
+      "x": 371,
+      "y": 214,
+      "timestamp": 1798637782189,
+      "msSinceShown": 40580,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 64293,
+        "point3d": {
+          "x": 0.4217,
+          "y": -0.2201,
+          "z": 0.642
+        }
+      }
+    },
+    {
+      "order": 40,
+      "view": "left",
+      "x": 342,
+      "y": 136,
+      "timestamp": 1798637782736,
+      "msSinceShown": 41127,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 46322,
+        "point3d": {
+          "x": -0.0541,
+          "y": 0.2967,
+          "z": 0.5698
+        }
+      }
+    },
+    {
+      "order": 41,
+      "view": "left",
+      "x": 382,
+      "y": 88,
+      "timestamp": 1798637783258,
+      "msSinceShown": 41649,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 62580,
+        "point3d": {
+          "x": 0.4138,
+          "y": 0.5002,
+          "z": 0.6394
+        }
+      }
+    },
+    {
+      "order": 42,
+      "view": "left",
+      "x": 344,
+      "y": 55,
+      "timestamp": 1798637784188,
+      "msSinceShown": 42579,
+      "hit3d": {
+        "meshName": "abstract",
+        "faceIndex": 3509,
+        "point3d": {
+          "x": -0.716,
+          "y": 0.6156,
+          "z": 0.7372
+        }
+      }
+    }
+  ],
+  "submittedAt": "2026-12-30T13:36:36.742Z",
+  "study": "v2",
+  "task": "object",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "sl8jnyfcmya6ftes",
+  "objectIndex": 2,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 55133,
+  "firstClickMs": 3261
+}
