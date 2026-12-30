@@ -1,0 +1,89 @@
+{
+  "modelSource": "builtin",
+  "shape": "bottle",
+  "objFile": "bottle_procedural",
+  "customObjRepoPath": null,
+  "answers": {
+    "questionType": "object",
+    "objectGuess": "Bottle",
+    "description": null,
+    "aestheticRating": null,
+    "attentionCheck": {
+      "afterObject": 5,
+      "typed": "test",
+      "passed": true,
+      "msTaken": 3105
+    }
+  },
+  "totalClicks": 5,
+  "totalHits": 1,
+  "faceHits": {},
+  "clicks": [
+    {
+      "order": 1,
+      "view": "top",
+      "x": 128,
+      "y": 89,
+      "timestamp": 1798637887736,
+      "msSinceShown": 704,
+      "hit3d": null
+    },
+    {
+      "order": 2,
+      "view": "top",
+      "x": 176,
+      "y": 117,
+      "timestamp": 1798637888708,
+      "msSinceShown": 1676,
+      "hit3d": null
+    },
+    {
+      "order": 3,
+      "view": "top",
+      "x": 157,
+      "y": 183,
+      "timestamp": 1798637889847,
+      "msSinceShown": 2815,
+      "hit3d": null
+    },
+    {
+      "order": 4,
+      "view": "top",
+      "x": 252,
+      "y": 87,
+      "timestamp": 1798637891495,
+      "msSinceShown": 4463,
+      "hit3d": {
+        "meshName": "neck",
+        "faceIndex": 8,
+        "point3d": {
+          "x": 0.0727,
+          "y": 0.3593,
+          "z": 0.0317
+        }
+      }
+    },
+    {
+      "order": 5,
+      "view": "top",
+      "x": 289,
+      "y": 33,
+      "timestamp": 1798637892631,
+      "msSinceShown": 5599,
+      "hit3d": null
+    }
+  ],
+  "submittedAt": "2026-12-30T13:38:17.917Z",
+  "study": "v2",
+  "task": "object",
+  "views": [
+    "left",
+    "front",
+    "top"
+  ],
+  "sessionId": "sl8jnyfcmya6ftes",
+  "objectIndex": 8,
+  "objectsTotal": 10,
+  "timeOnObjectMs": 10885,
+  "firstClickMs": 704
+}
